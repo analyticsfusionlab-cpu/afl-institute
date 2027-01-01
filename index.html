@@ -162,7 +162,46 @@
   "url": "https://aflinstitute.in/"
 }
 </script>
-</head>
+<style id="afl-credential-style">
+.afl-credentials{padding:72px 0;background:linear-gradient(140deg,#fbfcff 0%,#f1eefb 62%,#ebf7f7 100%);border-block:1px solid #e2e7ee;color:#192439}
+.afl-credentials .cred-intro{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:26px;align-items:end;margin-bottom:30px}
+.afl-credentials h2{font-size:clamp(2rem,3.2vw,3rem);line-height:1.12;margin:9px 0 12px;letter-spacing:-.035em}
+.afl-credentials .cred-intro p{margin:0;color:#4d596b;max-width:720px;line-height:1.65}
+.afl-credentials .cred-intro .kicker{color:#087d8e;font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.12em}
+.cred-intro .cred-actions{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:10px}
+.cred-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.cred-card{display:flex;flex-direction:column;gap:0;background:white;border:1px solid #e2e5ed;border-radius:20px;overflow:hidden;box-shadow:0 8px 28px #2522470e;min-width:0}
+.cred-stage{height:330px;display:flex;align-items:center;justify-content:center;padding:20px;background:radial-gradient(ellipse at 25% 10%,#fff 0%,#f4f1f8 75%,#ebeef4 100%);overflow:hidden}
+.cred-doc{position:relative;display:flex;justify-content:center;align-items:center;box-sizing:border-box;flex-direction:column;gap:7px;isolation:isolate;text-align:center;line-height:1.2;box-shadow:0 8px 22px #1c274528;font-family:Georgia,serif;font-weight:normal;color:#17264b}
+.cred-doc:after{content:"SAMPLE";position:absolute;inset:0;display:grid;place-items:center;font-family:Calibri,Arial,sans-serif;font-size:clamp(2rem,3.5vw,3.2rem);font-weight:bold;letter-spacing:.18em;color:#593c87;opacity:.18;transform:rotate(-24deg);pointer-events:none;z-index:3}
+.cred-doc strong,.cred-doc span,.cred-doc small{position:relative;z-index:1}
+.cred-doc img{width:54px;height:54px;object-fit:contain}
+.cred-doc .cred-brand{font-weight:bold;font-size:18px;letter-spacing:.06em}
+.cred-doc .cred-brand-sub{font-size:9px}
+.cred-doc .cred-banner{font-family:Calibri,Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:.04em;line-height:1.3;color:#fff;background:#172b54;padding:7px 8px;width:100%;border-bottom:2px solid #d7a849}
+.cred-doc .cred-name{font-weight:bold;font-size:14px;letter-spacing:.07em}
+.cred-doc .cred-field{font-size:11px;font-style:italic;color:#5d6876}
+.cred-doc .cred-rule{height:1px;width:66%;background:#b89654;margin:2px 0}
+.cred-doc .cred-status{font-family:Calibri,Arial,sans-serif;font-size:9px;color:#596471}
+.cred-doc-afl{width:209px;height:291px;background:linear-gradient(145deg,#fffef5,#fbf1d1);border:5px double #bd8d32;outline:1px solid #debd72;outline-offset:2px;padding:13px}
+.cred-doc-letter{width:209px;height:291px;background:#fff;border-top:6px solid #13294e;border-bottom:10px solid #13294e;padding:10px 11px;justify-content:flex-start}
+.cred-doc-letter img{width:43px;height:43px}
+.cred-doc-letter .cred-letterline{font-size:9px;text-align:left;line-height:1.45;color:#344159;width:100%;margin-top:2px}
+.cred-doc-digify{width:100%;max-width:344px;aspect-ratio:1.37;background:#fffdf2;border:6px double #9c3a2f;outline:1px solid #c19b3f;outline-offset:2px;padding:12px;gap:8px}
+.cred-doc-digify .cred-digify{font-family:Calibri,Arial,sans-serif;font-size:29px;letter-spacing:.1em;color:#31256a;font-weight:900}
+.cred-doc-digify .cred-banner{background:#78342e}
+.cred-doc-digify .cred-digify-title{font-size:22px;font-style:italic;color:#8f3a30;font-weight:bold}
+.cred-card-content{display:flex;flex-direction:column;gap:8px;padding:22px 22px 20px;flex:1;min-width:0}
+.cred-card-content .cred-kind{align-self:flex-start;padding:5px 9px;background:#f0ecf8;border-radius:5px;font-size:.76rem;font-weight:700;letter-spacing:.04em;color:#49348a}
+.cred-card-content h3{margin:0;font-size:1.38rem;line-height:1.2;color:#192439}
+.cred-card-content p{margin:0;font-size:1rem;line-height:1.5;color:#536073}
+.cred-card-content .cred-condition{display:flex;gap:8px;align-items:baseline;margin-top:auto;padding-top:12px;border-top:1px solid #e6eaf0;font-size:.93rem;color:#097b8c;font-weight:600}
+.cred-note{max-width:100%;font-size:.9rem;color:#596577;margin-top:18px;line-height:1.6}
+.cred-note a{color:#087d8e;text-decoration:underline}
+@media(max-width:1000px){.cred-grid{gap:13px}.cred-card-content{padding:17px}.cred-stage{padding:14px;height:316px}.cred-doc-digify{gap:5px}.cred-doc-digify .cred-digify{font-size:24px}.cred-doc-digify .cred-digify-title{font-size:18px}}
+@media(max-width:760px){.afl-credentials{padding:46px 0}.afl-credentials .cred-intro{grid-template-columns:1fr;gap:16px}.cred-intro .cred-actions{justify-content:flex-start}.cred-grid{grid-template-columns:1fr;gap:17px}.cred-stage{height:320px}.cred-card-content{padding:20px}.cred-doc-digify{width:min(100%,340px)}}
+@media(max-width:360px){.cred-stage{padding:14px}.cred-doc-digify{max-width:260px}.cred-doc-digify .cred-brand-sub{font-size:8px}.cred-doc-digify .cred-field{font-size:10px}.cred-doc-digify .cred-status{font-size:8px}}
+</style></head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#"><img src="afl-homepage/assets/logo.webp" alt="AFL Institute logo" width="100" height="100"><span><b>AFL Institute</b><small>Analytics Fusion Lab</small><span class="brand-slogan">Empowering Minds with Right Knowledge</span></span></a><button class="mobile-toggle" aria-expanded="false" aria-controls="navlinks" aria-label="Toggle navigation">☰</button><nav id="navlinks" aria-label="Main navigation"><div class="header-links"><a href="#" class="header-home" aria-current="page">Home</a><a href="#courses">Courses <span class="chevron">⌄</span></a><a href="https://aflinstitute.in/about.html">About Us</a><a href="https://aflinstitute.in/syllabus.html">Syllabus</a><a href="https://aflinstitute.in/blog.html">Blog</a><a href="https://aflinstitute.in/contact.html">Contact</a></div><div class="header-quick-actions" aria-label="Quick services"><button class="header-quick-action" type="button" data-enquire>FREE Career Counselling</button><a class="header-quick-action" href="https://aflinstitute.in/corporate-training-vadodara.html">Corporate Training</a><a class="header-quick-action" href="https://aflinstitute.in/remote-it-job-support.html">Remote IT Job Support</a></div></nav></div></header>
 <main>
@@ -219,6 +258,38 @@
     <div><h3>Benefits for AFL Students</h3><ul><li>Certification opportunities through Digify.</li><li>Industry-focused skill development.</li><li>Practical and career-oriented learning.</li><li>Student and study center verification facility.</li></ul></div>
     <div><h3>Career Benefits</h3><ul><li>Strengthen your professional profile.</li><li>Build practical and technical skills.</li><li>Improve interview readiness.</li><li>Develop job-oriented skills.</li></ul></div>
   </div>
+</div></section>
+<section class="afl-credentials" id="professional-certificates" aria-labelledby="credentials-title">
+<div class="wrap">
+  <div class="cred-intro">
+    <div><p class="kicker">Credentials &amp; recognition</p><h2 id="credentials-title">Earn Your Professional Certificate</h2><p>Build skills you can demonstrate. Celebrate your successful training or internship completion with credentials that support your professional profile, resume and career journey.</p></div>
+    <div class="cred-actions"><button type="button" class="btn primary" data-enquire>Ask About Certification</button><a class="btn outline" href="https://www.digifygroup.com/" target="_blank" rel="noopener">Visit Digify</a></div>
+  </div>
+  <div class="cred-grid">
+    <article class="cred-card">
+      <div class="cred-stage" aria-hidden="true"><div class="cred-doc cred-doc-afl">
+        <img src="afl-homepage/assets/logo.webp" width="54" height="54" loading="lazy" decoding="async" alt="">
+        <strong class="cred-brand">AFL INSTITUTE</strong><span class="cred-brand-sub">Analytics Fusion Lab Institute</span>
+        <span class="cred-banner">CERTIFICATE OF COMPLETION</span><span class="cred-field">Presented to</span><strong class="cred-name">SAMPLE LEARNER</strong><span class="cred-rule"></span><span class="cred-field">For completing training in</span><strong>CYBER SECURITY</strong><span class="cred-status">Illustrative sample · Not a valid certificate</span>
+      </div></div>
+      <div class="cred-card-content"><span class="cred-kind">Course completion</span><h3>AFL Course Certificate</h3><p>Recognize the successful completion of your AFL training program and showcase your learning on your professional profile.</p><div class="cred-condition"><span aria-hidden="true">✓</span> Awarded on successful completion</div></div>
+    </article>
+    <article class="cred-card">
+      <div class="cred-stage" aria-hidden="true"><div class="cred-doc cred-doc-letter">
+        <img src="afl-homepage/assets/logo.webp" width="43" height="43" loading="lazy" decoding="async" alt="">
+        <strong class="cred-brand">AFL INSTITUTE</strong><span class="cred-brand-sub">Analytics Fusion Lab Institute</span><span class="cred-banner">INTERNSHIP LETTER</span><strong style="font-size:11px">IT &amp; Network Security</strong>
+        <span class="cred-letterline">To: Sample Learner</span><span class="cred-letterline">This illustrative completion letter represents practical learning experience in an internship program.</span><span class="cred-letterline">Project work · Technical skills · Professional development</span><span class="cred-rule"></span><span class="cred-status">Sample only · No signature or registration</span>
+      </div></div>
+      <div class="cred-card-content"><span class="cred-kind">Practical experience</span><h3>Internship Completion Letter</h3><p>Document your practical internship experience, technical learning and project work after completing an eligible AFL internship.</p><div class="cred-condition"><span aria-hidden="true">✓</span> For eligible internship participants</div></div>
+    </article>
+    <article class="cred-card">
+      <div class="cred-stage" aria-hidden="true"><div class="cred-doc cred-doc-digify">
+        <strong class="cred-digify">DIGIFY</strong><span class="cred-brand-sub">Educational &amp; Technologies Foundation</span><span class="cred-digify-title">Certificate</span><span class="cred-field">Sample learner · Cyber Security</span><span class="cred-rule"></span><strong style="font-size:11px">AFL Institute · Authorized Study Center</strong><span class="cred-status">Illustrative sample · Not a valid credential</span>
+      </div></div>
+      <div class="cred-card-content"><span class="cred-kind">Certification opportunity</span><h3>Digify Certificate</h3><p>Explore certification opportunities through Digify Educational &amp; Technologies Foundation at AFL's authorized study center.</p><div class="cred-condition"><span aria-hidden="true">✓</span> Subject to program and eligibility</div></div>
+    </article>
+  </div>
+  <p class="cred-note">Illustrative samples inspired by AFL's training and internship documents. Personal details, registration numbers, QR codes and signatures have been excluded. Credential eligibility and verification depend on the selected program and issuer.</p>
 </div></section>
 <section class="section success-section" id="success-stories"><div class="wrap"><div class="success-heading"><p class="kicker">Student Placement Highlights</p><h2>Our Success Stories</h2><p>Explore the career journeys of AFL Institute students.</p></div><div class="success-controls"><button type="button" class="success-toggle" aria-controls="success-slider" hidden>Pause slider</button></div><div class="success-slider" id="success-slider" tabindex="0" aria-label="Student success stories, horizontally scrollable"><div class="success-grid"><article class="success-card"><img class="success-avatar" src="afl-homepage/assets/placements/parth-valand.webp" width="115" height="115" alt="Parth Valand" loading="lazy" decoding="async"><h3>Parth Valand</h3><p class="success-role">Business Advisor</p><div class="success-company"><img src="afl-homepage/assets/placements/odoo-logo.webp" alt="Odoo" loading="lazy" decoding="async" width="120" height="40"></div></article><article class="success-card"><img class="success-avatar" src="afl-homepage/assets/placements/ashutosh.webp" width="115" height="115" alt="Ashutosh" loading="lazy" decoding="async"><h3>Ashutosh</h3><p class="success-role">Operation Analyst</p><div class="success-company"><img src="afl-homepage/assets/placements/niq.webp" alt="NIQ" loading="lazy" decoding="async" width="120" height="40"></div></article><article class="success-card"><img class="success-avatar" src="afl-homepage/assets/placements/kushal.webp" width="115" height="115" alt="Kushal" loading="lazy" decoding="async"><h3>Kushal</h3><p class="success-role">Operation Analyst</p><div class="success-company"><img src="afl-homepage/assets/placements/collabera.png" alt="Collabera" loading="lazy" decoding="async" width="120" height="40"></div></article><article class="success-card"><img class="success-avatar" src="afl-homepage/assets/placements/pratik.webp" width="115" height="115" alt="Pratik" loading="lazy" decoding="async"><h3>Pratik</h3><p class="success-role">Data Analyst</p><div class="success-company"><img src="afl-homepage/assets/placements/civica.webp" alt="Civica" loading="lazy" decoding="async" width="120" height="40"></div></article><article class="success-card"><img class="success-avatar" src="afl-homepage/assets/placements/janhavi.webp" width="115" height="115" alt="Janhavi" loading="lazy" decoding="async"><h3>Janhavi</h3><p class="success-role">Sr Data Analyst</p><div class="success-company"><img src="afl-homepage/assets/placements/stemmons.webp" alt="Stemmons" loading="lazy" decoding="async" width="120" height="40"></div></article><article class="success-card"><img class="success-avatar" src="afl-homepage/assets/placements/tushar.webp" width="115" height="115" alt="Tushar" loading="lazy" decoding="async"><h3>Tushar</h3><p class="success-role">Content Analyst</p><div class="success-company"><img src="afl-homepage/assets/placements/tam-media-logo.webp" alt="TAM Media Research" loading="lazy" decoding="async" width="120" height="40"></div></article><article class="success-card"><img class="success-avatar" src="afl-homepage/assets/placements/rachit.webp" width="115" height="115" alt="Rachit" loading="lazy" decoding="async"><h3>Rachit</h3><p class="success-role">SQL Developer</p><div class="success-company"><img src="afl-homepage/assets/placements/numerator-logo.webp" alt="Numerator" loading="lazy" decoding="async" width="120" height="40"></div></article><article class="success-card"><img class="success-avatar" src="afl-homepage/assets/placements/aditi-jethwa.webp" width="115" height="115" alt="Aditi Jethwa" loading="lazy" decoding="async"><h3>Aditi Jethwa</h3><p class="success-role">Content Analyst</p><div class="success-company"><img src="afl-homepage/assets/placements/tam-media-logo.webp" alt="TAM Media Research" loading="lazy" decoding="async" width="120" height="40"></div></article><article class="success-card"><div class="success-avatar success-initial" role="img" aria-label="Dhanvesari initials">D</div><h3>Dhanvesari</h3><p class="success-role">Content Analyst</p><div class="success-company"><img src="afl-homepage/assets/placements/tam-media-logo.webp" alt="TAM Media Research" loading="lazy" decoding="async" width="120" height="40"></div></article></div></div></div></section>
 <section class="section soft"><div class="wrap"><p class="kicker">From learning to career</p><h2>Data Analytics &amp; IT Course Placement Success in Vadodara</h2><p>Career preparation at AFL includes practical projects, resume building, mock interviews and placement assistance.</p><div class="steps"><div><span>01</span><h3>Learn</h3><p>Understand the fundamentals.</p></div><div><span>02</span><h3>Practice</h3><p>Apply skills through exercises.</p></div><div><span>03</span><h3>Build</h3><p>Develop portfolio projects.</p></div><div><span>04</span><h3>Prepare</h3><p>Get career and interview guidance.</p></div></div><a class="btn outline" href="https://aflinstitute.in/hire-afl-talent.html">Hire AFL Talent</a></div></section>
