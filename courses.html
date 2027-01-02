@@ -1,686 +1,109 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Updated Title tags and standard SEO stuff -->
-    <title>IT Courses in Vadodara | Data, AI, Cloud | AFL Institute</title>
-    
-    <!-- Favicon -->
-    <link rel="icon" href="assets/images/logo.webp" type="image/png">
-
-    <!-- Dynamic SEO Meta Tags -->
-        <meta name="description" content="Explore Data Analytics, Data Science, AI/ML, AWS Cloud, Cyber Security, Digital Marketing and Graphic Design courses in Vadodara with placement support.">
-    <meta name="keywords" content="Generative AI Course Vadodara, Python Data Science Certification, AWS Cloud Training, Web Development Course Gujarat, Software Testing Certification">
-    <meta name="author" content="Analytics Fusion Lab Institute">
-
-    <!-- Open Graph / Social SEO -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://aflinstitute.in/courses.html">
-    <meta property="og:title" content="IT Courses in Vadodara | Data, AI, Cloud | AFL Institute">
-    <meta property="og:description" content="Explore Data Analytics, Data Science, AI/ML, AWS Cloud, Cyber Security, Digital Marketing and Graphic Design courses in Vadodara with placement support.">
-    <meta property="og:image" content="https://aflinstitute.in/assets/images/logo.webp">
-
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://aflinstitute.in/courses.html" />
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="assets/css/style.css?v=19">
-
-    <!-- Courses Page Header Alignment Fix -->
-    <style>
-        /* Keep AFL header identical and horizontal on desktop */
-        .afl-header {
-            background: #08111f !important;
-            border-bottom: 1px solid rgba(22, 199, 232, 0.18) !important;
-        }
-
-        .afl-header .afl-navbar {
-            width: 100% !important;
-            max-width: 1520px !important;
-            min-height: 125px !important;
-            margin: 0 auto !important;
-            padding: 0 28px !important;
-            display: flex !important;
-            flex-direction: row !important;
-            align-items: center !important;
-            justify-content: space-between !important;
-            flex-wrap: nowrap !important;
-            gap: 24px !important;
-        }
-
-        .afl-header .afl-brand {
-            display: flex !important;
-            flex-direction: row !important;
-            align-items: center !important;
-            justify-content: flex-start !important;
-            flex-wrap: nowrap !important;
-            gap: 13px !important;
-            flex: 0 0 auto !important;
-            text-decoration: none !important;
-            white-space: nowrap !important;
-        }
-
-        .afl-header .afl-brand img {
-            width: 112px !important;
-            height: 112px !important;
-            min-width: 112px !important;
-            object-fit: contain !important;
-            display: block !important;
-            border-radius: 0 !important;
-            margin: 0 !important;
-        }
-
-        .afl-header .afl-brand-text {
-            display: flex !important;
-            flex-direction: column !important;
-            align-items: flex-start !important;
-            justify-content: center !important;
-            gap: 2px !important;
-            line-height: 1.02 !important;
-            white-space: nowrap !important;
-        }
-
-        .afl-header .afl-brand-text strong,
-        .afl-header .afl-brand-text span {
-            display: block !important;
-            margin: 0 !important;
-            padding: 0 !important;
-            font-family: "Outfit", sans-serif !important;
-            font-size: 34px !important;
-            font-weight: 800 !important;
-            line-height: 1.05 !important;
-            letter-spacing: -0.6px !important;
-        }
-
-        .afl-header .afl-brand-text strong {
-            color: #ffffff !important;
-        }
-
-        .afl-header .afl-brand-text span {
-            color: #16c7e8 !important;
-        }
-
-        .afl-header .afl-nav {
-            display: flex !important;
-            flex-direction: row !important;
-            align-items: center !important;
-            justify-content: flex-end !important;
-            flex-wrap: nowrap !important;
-            gap: 24px !important;
-            margin-left: auto !important;
-            width: auto !important;
-            position: static !important;
-            background: transparent !important;
-            box-shadow: none !important;
-            padding: 0 !important;
-        }
-
-        .afl-header .afl-nav .nav-item {
-            display: inline-flex !important;
-            align-items: center !important;
-            gap: 6px !important;
-            color: #ffffff !important;
-            font-size: 15px !important;
-            font-weight: 600 !important;
-            line-height: 1 !important;
-            text-decoration: none !important;
-            white-space: nowrap !important;
-            padding: 18px 0 16px !important;
-            border-bottom: 2px solid transparent !important;
-        }
-
-        .afl-header .afl-nav .nav-item:hover,
-        .afl-header .afl-nav .nav-item.active {
-            color: #16c7e8 !important;
-        }
-
-        .afl-header .afl-nav .nav-item.active {
-            border-bottom-color: #16c7e8 !important;
-        }
-
-        .afl-header .nav-arrow {
-            font-size: 12px !important;
-        }
-
-        .afl-header .afl-header-cta {
-            display: inline-flex !important;
-            align-items: center !important;
-            justify-content: center !important;
-            min-height: 44px !important;
-            padding: 0 18px !important;
-            border-radius: 4px !important;
-            background: #16b8d4 !important;
-            color: #ffffff !important;
-            font-size: 14px !important;
-            font-weight: 700 !important;
-            line-height: 1 !important;
-            text-decoration: none !important;
-            white-space: nowrap !important;
-        }
-
-        .afl-header .mobile-menu-btn {
-            display: none !important;
-        }
-
-        /* Slightly tighten header only on smaller desktop/laptop widths */
-        @media (max-width: 1380px) and (min-width: 1001px) {
-            .afl-header .afl-navbar {
-                padding: 0 20px !important;
-                gap: 16px !important;
-            }
-
-            .afl-header .afl-brand img {
-                width: 92px !important;
-                height: 92px !important;
-                min-width: 92px !important;
-            }
-
-            .afl-header .afl-brand-text strong,
-            .afl-header .afl-brand-text span {
-                font-size: 27px !important;
-            }
-
-            .afl-header .afl-nav {
-                gap: 16px !important;
-            }
-
-            .afl-header .afl-nav .nav-item {
-                font-size: 14px !important;
-            }
-
-            .afl-header .afl-header-cta {
-                padding: 0 14px !important;
-                font-size: 13px !important;
-            }
-        }
-
-        /* Mobile/tablet */
-        @media (max-width: 1000px) {
-            .afl-header .afl-navbar {
-                min-height: 92px !important;
-                padding: 0 18px !important;
-                gap: 14px !important;
-            }
-
-            .afl-header .afl-brand img {
-                width: 72px !important;
-                height: 72px !important;
-                min-width: 72px !important;
-            }
-
-            .afl-header .afl-brand-text strong,
-            .afl-header .afl-brand-text span {
-                font-size: 22px !important;
-            }
-
-            .afl-header .mobile-menu-btn {
-                display: inline-flex !important;
-                align-items: center !important;
-                justify-content: center !important;
-                margin-left: auto !important;
-                color: #ffffff !important;
-                background: transparent !important;
-                border: 0 !important;
-                font-size: 26px !important;
-                cursor: pointer !important;
-            }
-
-            .afl-header .afl-nav {
-                display: none !important;
-                position: absolute !important;
-                top: 92px !important;
-                left: 0 !important;
-                right: 0 !important;
-                width: 100% !important;
-                padding: 18px !important;
-                background: #08111f !important;
-                flex-direction: column !important;
-                align-items: stretch !important;
-                gap: 0 !important;
-                z-index: 9999 !important;
-                border-top: 1px solid rgba(22, 199, 232, 0.15) !important;
-            }
-
-            .afl-header .afl-nav.active {
-                display: flex !important;
-            }
-
-            .afl-header .afl-nav .nav-item {
-                width: 100% !important;
-                padding: 14px 4px !important;
-                border-bottom: 1px solid rgba(255,255,255,0.08) !important;
-            }
-
-            .afl-header .afl-nav .nav-item.active {
-                color: #16c7e8 !important;
-            }
-
-            .afl-header .afl-header-cta {
-                margin-top: 14px !important;
-                min-height: 46px !important;
-            }
-        }
-
-        @media (max-width: 560px) {
-            .afl-header .afl-brand img {
-                width: 62px !important;
-                height: 62px !important;
-                min-width: 62px !important;
-            }
-
-            .afl-header .afl-brand-text strong,
-            .afl-header .afl-brand-text span {
-                font-size: 17px !important;
-                letter-spacing: -0.2px !important;
-            }
-        }
-    </style>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://aflinstitute.in/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "IT Courses in Vadodara",
-      "item": "https://aflinstitute.in/courses.html"
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": "IT Courses in Vadodara at AFL Institute",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Data Analytics Course in Vadodara",
-      "url": "https://aflinstitute.in/data-analytics-course-vadodara.html"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Data Science Course in Vadodara",
-      "url": "https://aflinstitute.in/data-science-course-vadodara.html"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "AI & Machine Learning Course in Vadodara",
-      "url": "https://aflinstitute.in/ai-ml-course-vadodara.html"
-    },
-    {
-      "@type": "ListItem",
-      "position": 4,
-      "name": "AWS Cloud Course in Vadodara",
-      "url": "https://aflinstitute.in/aws-cloud-course-vadodara.html"
-    },
-    {
-      "@type": "ListItem",
-      "position": 5,
-      "name": "Cyber Security Course in Vadodara",
-      "url": "https://aflinstitute.in/cyber-security-course-vadodara/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 6,
-      "name": "Digital Marketing Course in Vadodara",
-      "url": "https://aflinstitute.in/digital-marketing-course-vadodara.html"
-    },
-    {
-      "@type": "ListItem",
-      "position": 7,
-      "name": "Graphic Design Course in Vadodara",
-      "url": "https://aflinstitute.in/graphic-design-course-vadodara.html"
-    }
-  ]
-}
-</script>
-</head>
-
-<body>
-    <!-- AFL Shared Header - Keep identical on every page -->
-    <header class="main-header afl-header" id="header">
-        <div class="container afl-navbar">
-
-            <a href="/" class="afl-brand" aria-label="AFL Institute - Analytics Fusion Lab">
-                <img width="160" height="160" src="assets/images/logo-160.webp" alt="AFL Institute - Analytics Fusion Lab">
-                <div class="afl-brand-text">
-                    <strong>AFL Institute</strong>
-                    <span>Analytics Fusion Lab</span>
-                </div>
-            </a>
-
-            <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open navigation">
-                <i class="fa-solid fa-bars"></i>
-            </button>
-
-            <nav class="nav-menu afl-nav" id="navMenu">
-                <a href="/" class="nav-item">Home</a>
-                <a href="about.html" class="nav-item">About Us</a>
-                <a href="courses.html" class="nav-item active">
-                    Courses
-                    <i class="fa-solid fa-chevron-down nav-arrow"></i>
-                </a>
-                <a href="hire-afl-talent.html" class="nav-item">Hire AFL Talent</a>
-                <a href="join-afl-team.html" class="nav-item">Join AFL Team</a>
-                <a href="contact.html" class="nav-item">Contact</a>
-                <a href="contact.html" class="afl-header-cta">FREE Career Counselling</a>
-            </nav>
-
-        </div>
-    </header>
-<main id="main-content">
-<section class="section-padding bg-light">
-    <div class="container">
-
-        <div style="text-align:center; margin-bottom:42px;">
-            <h1 class="section-title">Job-Oriented IT Courses in Vadodara</h1>
-            <p class="section-subtitle">
-                Build practical, industry-relevant skills with AFL Institute's technology,
-                analytics, cloud, marketing and development programs in Vadodara.
-            </p>
-        </div>
-
-        <div class="features-grid">
-
-            <!-- 1. Data Analytics -->
-            <div class="feature-card" data-tilt data-tilt-glare="true" data-tilt-max-glare="0.2" data-tilt-scale="1.05">
-                <div class="feature-icon"><i class="fa-solid fa-chart-column"></i></div>
-                <h3 class="feature-title">Data Analytics</h3>
-                <p class="feature-desc">Learn Advanced Excel, SQL, Power BI, Python, Statistics and AI tools for practical data analysis and business reporting.</p>
-                <a href="data-analytics-course-vadodara.html" class="feature-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-
-            <!-- 2. Data Science -->
-            <div class="feature-card" data-tilt data-tilt-glare="true" data-tilt-max-glare="0.2" data-tilt-scale="1.05">
-                <div class="feature-icon"><i class="fa-solid fa-chart-pie"></i></div>
-                <h3 class="feature-title">Data Science</h3>
-                <p class="feature-desc">Build skills in Python, Statistics, Machine Learning, data visualization and practical data science workflows.</p>
-                <a href="data-science-course-vadodara.html" class="feature-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-
-            <!-- 3. AI / ML -->
-            <div class="feature-card" data-tilt data-tilt-glare="true" data-tilt-max-glare="0.2" data-tilt-scale="1.05">
-                <div class="feature-icon"><i class="fa-solid fa-brain"></i></div>
-                <h3 class="feature-title">AI / Machine Learning</h3>
-                <p class="feature-desc">Learn Artificial Intelligence, Machine Learning, predictive modelling and modern AI concepts for practical applications.</p>
-                <a href="ai-ml-course-vadodara.html" class="feature-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-
-            <!-- 4. AWS Cloud -->
-            <div class="feature-card" data-tilt data-tilt-glare="true" data-tilt-max-glare="0.2" data-tilt-scale="1.05">
-                <div class="feature-icon"><i class="fa-brands fa-aws"></i></div>
-                <h3 class="feature-title">AWS Cloud</h3>
-                <p class="feature-desc">Learn AWS cloud services, infrastructure, deployment, security and essential cloud concepts through practical learning.</p>
-                <a href="aws-cloud-course-vadodara.html" class="feature-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-
-            <!-- 5. Digital Marketing -->
-            <div class="feature-card" data-tilt data-tilt-glare="true" data-tilt-max-glare="0.2" data-tilt-scale="1.05">
-                <div class="feature-icon"><i class="fa-solid fa-bullhorn"></i></div>
-                <h3 class="feature-title">Digital Marketing</h3>
-                <p class="feature-desc">Learn SEO, Social Media Marketing, Meta Ads, Google Ads, content strategy and campaign analytics.</p>
-                <a href="digital-marketing-course-vadodara.html" class="feature-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-
-            <!-- 6. Graphic Design -->
-            <div class="feature-card" data-tilt data-tilt-glare="true" data-tilt-max-glare="0.2" data-tilt-scale="1.05">
-                <div class="feature-icon"><i class="fa-solid fa-pen-ruler"></i></div>
-                <h3 class="feature-title">Graphic Design</h3>
-                <p class="feature-desc">Learn Photoshop, Illustrator, Canva, branding and practical visual communication skills for digital and print design.</p>
-                <a href="graphic-design-course-vadodara.html" class="feature-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-
-            <!-- 7. Cyber Security -->
-            <div class="feature-card" data-tilt data-tilt-glare="true" data-tilt-max-glare="0.2" data-tilt-scale="1.05">
-                <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
-                <h3 class="feature-title">Cyber Security</h3>
-                <p class="feature-desc">Learn networking, Linux, ethical hacking fundamentals, web security, vulnerability assessment, SOC, SIEM and incident response through practical labs.</p>
-                <a href="cyber-security-course-vadodara/" class="feature-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-
-            <!-- 8. DevOps -->
-            <div class="feature-card" data-tilt data-tilt-glare="true" data-tilt-max-glare="0.2" data-tilt-scale="1.05">
-                <div class="feature-icon"><i class="fa-solid fa-gears"></i></div>
-                <h3 class="feature-title">DevOps Course</h3>
-                <p class="feature-desc">Learn DevOps fundamentals, CI/CD, Git, Docker, Jenkins, Kubernetes and automation concepts for modern software delivery.</p>
-                <a href="contact.html" class="feature-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-
-            <!-- 9. Full-Stack Development -->
-            <div class="feature-card" data-tilt data-tilt-glare="true" data-tilt-max-glare="0.2" data-tilt-scale="1.05">
-                <div class="feature-icon"><i class="fa-solid fa-code"></i></div>
-                <h3 class="feature-title">Full-Stack Development</h3>
-                <p class="feature-desc">Learn front-end, back-end, databases, APIs and complete web application development through hands-on projects.</p>
-                <a href="contact.html" class="feature-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-
-            <!-- 10. Machine Learning -->
-            <div class="feature-card" data-tilt data-tilt-glare="true" data-tilt-max-glare="0.2" data-tilt-scale="1.05">
-                <div class="feature-icon"><i class="fa-solid fa-robot"></i></div>
-                <h3 class="feature-title">Machine Learning</h3>
-                <p class="feature-desc">Learn supervised and unsupervised learning, model building, evaluation and practical predictive analytics using Python.</p>
-                <a href="contact.html" class="feature-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-
-            <!-- 11. IT Internship -->
-            <div class="feature-card" data-tilt data-tilt-glare="true" data-tilt-max-glare="0.2" data-tilt-scale="1.05">
-                <div class="feature-icon"><i class="fa-solid fa-laptop-code"></i></div>
-                <h3 class="feature-title">IT Internship</h3>
-                <p class="feature-desc">Gain practical exposure through guided projects, industry-oriented assignments and hands-on technology learning.</p>
-                <a href="contact.html" class="feature-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-
-            <!-- 12. Coding Course -->
-            <div class="feature-card" data-tilt data-tilt-glare="true" data-tilt-max-glare="0.2" data-tilt-scale="1.05">
-                <div class="feature-icon"><i class="fa-solid fa-terminal"></i></div>
-                <h3 class="feature-title">Coding Course</h3>
-                <p class="feature-desc">Build programming fundamentals, logical thinking and problem-solving skills with practical coding exercises.</p>
-                <a href="contact.html" class="feature-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-
-            <!-- 13. SEO -->
-            <div class="feature-card" data-tilt data-tilt-glare="true" data-tilt-max-glare="0.2" data-tilt-scale="1.05">
-                <div class="feature-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
-                <h3 class="feature-title">SEO Course</h3>
-                <p class="feature-desc">Learn keyword research, on-page SEO, technical SEO, link building, local SEO and website performance tracking.</p>
-                <a href="contact.html" class="feature-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-
-            <!-- 14. Python -->
-            <div class="feature-card" data-tilt data-tilt-glare="true" data-tilt-max-glare="0.2" data-tilt-scale="1.05">
-                <div class="feature-icon"><i class="fa-brands fa-python"></i></div>
-                <h3 class="feature-title">Python Course</h3>
-                <p class="feature-desc">Learn Python programming from fundamentals to practical data handling, automation and problem-solving applications.</p>
-                <a href="contact.html" class="feature-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-
-            <!-- 15. Advanced Excel -->
-            <div class="feature-card" data-tilt data-tilt-glare="true" data-tilt-max-glare="0.2" data-tilt-scale="1.05">
-                <div class="feature-icon"><i class="fa-solid fa-file-excel"></i></div>
-                <h3 class="feature-title">Advanced Excel</h3>
-                <p class="feature-desc">Master advanced formulas, PivotTables, dashboards, Power Query, data cleaning and productivity techniques in Excel.</p>
-                <a href="contact.html" class="feature-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-
-            <!-- 16. DBA & SQL -->
-            <div class="feature-card" data-tilt data-tilt-glare="true" data-tilt-max-glare="0.2" data-tilt-scale="1.05">
-                <div class="feature-icon"><i class="fa-solid fa-database"></i></div>
-                <h3 class="feature-title">DBA &amp; SQL Course</h3>
-                <p class="feature-desc">Learn SQL querying, database concepts, joins, subqueries, views, procedures and practical database management fundamentals.</p>
-                <a href="contact.html" class="feature-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-<!-- Footer Section -->
-</main>
-<footer class="main-footer">
-    <div class="container">
-        <div class="footer-grid">
-            <!-- Brand Info -->
-            <div class="footer-widget">
-                <a href="/" class="logo"
-                    style="margin-bottom: 20px; display: inline-flex; align-items: center;">
-                    <img width="160" height="160" src="assets/images/logo-160.webp" alt="Analytics Fusion Lab Logo"
-                        style="height: 75px; border-radius: 50%; border: 2px solid white; margin-right: 15px;">
-                    <span class="logo-text" style="color: white; font-size: 1.5rem;">Analytics Fusion Lab Institute</span>
-                </a>
-                <p class="footer-desc"><strong>Empowering Minds With Right Knowledge.</strong><br>Specialized training
-                    in AI, ML, Data Science, and Gen AI.</p>
-                <div class="social-links">
-                    <a aria-label="Facebook" href="https://www.facebook.com/share/1DAAJi81hw/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
-                    <a aria-label="Instagram" href="https://www.instagram.com/analytics_fusion.lab" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-                    <a aria-label="LinkedIn" href="https://www.linkedin.com/in/analytics-fusion-lab-4167803a5" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
-                </div>
-            </div>
-
-            <!-- Quick Links -->
-            <div class="footer-widget">
-                <h4>Quick Links</h4>
-                <ul class="footer-links">
-                    <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
-                    <li><a href="courses.html"><i class="fa-solid fa-chevron-right"></i> Our Courses</a></li>
-                    <li><a href="hire-afl-talent.html"><i class="fa-solid fa-chevron-right"></i> Hire AFL Talent</a></li>
-                    <li><a href="join-afl-team.html"><i class="fa-solid fa-chevron-right"></i> Join AFL Team</a></li>
-                    <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
-                </ul>
-            </div>
-
-            <!-- Top Courses -->
-            <div class="footer-widget">
-                <h4>Core Programs</h4>
-                <ul class="footer-links">
-                    <li><a href="data-analytics-course-vadodara.html"><i class="fa-solid fa-chevron-right"></i> Data Analytics</a></li>
-                    <li><a href="data-science-course-vadodara.html"><i class="fa-solid fa-chevron-right"></i> Data Science</a></li>
-                    <li><a href="ai-ml-course-vadodara.html"><i class="fa-solid fa-chevron-right"></i> AI / ML</a></li>
-                    <li><a href="aws-cloud-course-vadodara.html"><i class="fa-solid fa-chevron-right"></i> AWS Cloud</a></li>
-                    <li><a href="digital-marketing-course-vadodara.html"><i class="fa-solid fa-chevron-right"></i> Digital Marketing</a></li>
-                    <li><a href="graphic-design-course-vadodara.html"><i class="fa-solid fa-chevron-right"></i> Graphic Design</a></li>
-                    <li><a href="cyber-security-course-vadodara/"><i class="fa-solid fa-chevron-right"></i> Cyber Security</a></li>
-                </ul>
-            </div>
-
-            <!-- Contact Info -->
-            <div class="footer-widget">
-                <h4>Get In Touch</h4>
-                <ul class="contact-info">
-                    <li>
-                        <i class="fa-solid fa-location-dot"></i>
-                        <div>
-                            <strong>Vadodara:</strong><br>
-                            407, Helix, Opposite Hotel Surya,<br>
-                            Sayajigunj, Vadodara, Gujarat 390007
-                        </div>
-                    </li>
-                    <li>
-                        <i class="fa-solid fa-phone"></i>
-                        <div><a href="tel:+919054616214" style="color:inherit;">+91 90546 16214</a></div>
-                    </li>
-                    <li>
-                        <i class="fa-brands fa-whatsapp"></i>
-                        <div><a href="https://wa.me/919054616214" target="_blank" style="color:inherit;">+91 90546 16214</a></div>
-                    </li>
-                </ul>
-            </div>
-        </div>
-
-        <div class="footer-bottom" style="text-align: center;">
-            <p>&copy; 2026 Analytics Fusion Lab Institute. All Rights Reserved.</p>
-            <p style="margin-top: 8px; font-size: 0.9rem; color: var(--text-light);">Designed &amp; Developed by <strong>AFL Institute</strong></p>
-        </div>
-    </div>
+<!doctype html><html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IT Courses in Vadodara | Data, AI, Cloud | AFL Institute</title><meta name="description" content="Explore Data Analytics, Data Science, AI/ML, AWS Cloud, Cyber Security, Digital Marketing and Graphic Design courses in Vadodara with placement support."><link rel="canonical" href="https://aflinstitute.in/courses.html"><link rel="icon" href="/assets/images/logo.webp"><meta property="og:title" content="IT Courses in Vadodara | Data, AI, Cloud | AFL Institute"><meta property="og:description" content="Explore Data Analytics, Data Science, AI/ML, AWS Cloud, Cyber Security, Digital Marketing and Graphic Design courses in Vadodara with placement support."><meta property="og:url" content="https://aflinstitute.in/courses.html"><meta property="og:type" content="website"><link rel="stylesheet" href="/afl-homepage/homepage.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "IT Courses in Vadodara | Data, AI, Cloud | AFL Institute", "description": "Explore Data Analytics, Data Science, AI/ML, AWS Cloud, Cyber Security, Digital Marketing and Graphic Design courses in Vadodara with placement support.", "url": "https://aflinstitute.in/courses.html", "inLanguage": "en-IN", "publisher": {"@type": "Organization", "name": "AFL Institute", "url": "https://aflinstitute.in/"}}</script><style>
+.p-main{font-family:Calibri,"Segoe UI",Arial,sans-serif;color:#182337;line-height:1.55;overflow:hidden;background:#fff}.p-main *{box-sizing:border-box}.p-wrap{max-width:1390px;margin:auto;padding:0 clamp(18px,5vw,72px)}.p-hero{padding:28px 0 62px;background:radial-gradient(ellipse at 98% 10%,#e8f7f7 0,transparent 62%),linear-gradient(135deg,#fff 45%,#f4f0fd)}.p-crumb{font-size:15px;margin-bottom:26px;color:#546078}.p-crumb a{color:#087f8c}.p-hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}.p-kicker{display:inline-block;letter-spacing:.11em;text-transform:uppercase;color:#087b87;font-weight:700;font-size:13px;border:1px solid #cce7e9;border-radius:30px;padding:7px 14px;background:#fff}.p-main h1{font-size:clamp(36px,4.5vw,65px);line-height:1.08;color:#162237;letter-spacing:-.028em;margin:20px 0}.p-main h1 em{color:#087f8c;font-style:normal}.p-intro{font:clamp(17px,1.6vw,21px)/1.65 Georgia,serif;color:#48556a;max-width:780px;margin:0 0 24px}.p-hero-image{display:block;width:100%;height:auto;aspect-ratio:1.68;object-fit:cover;border-radius:22px;border:1px solid #e4e7ef;box-shadow:0 20px 45px #20365c12;background:#f3f6fa}.p-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.p-btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none!important;font:700 16px/1.25 Calibri,"Segoe UI",sans-serif;border:1px solid #45338e;border-radius:9px;padding:14px 22px;min-height:48px;justify-content:center;cursor:pointer;color:#45338e;background:#fff}.p-btn.primary{background:#45338e;color:#fff;box-shadow:0 6px 20px #45338e25}.p-btn:hover{filter:brightness(.95);transform:translateY(-1px)}.p-btn:focus-visible,.p-main summary:focus-visible,.p-main input:focus-visible,.p-main select:focus-visible{outline:3px solid #0c9ba6;outline-offset:3px}.p-section{padding:55px 0}.p-section.tint{background:#f7f8fc;border-block:1px solid #eef0f5}.p-main h2{font-size:clamp(27px,3vw,42px);line-height:1.15;color:#19253a;letter-spacing:-.02em;margin:0 0 12px}.p-sub{color:#586477;font-size:18px;margin:0 0 26px;max-width:850px}.p-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}.p-card{border:1px solid #e1e5ed;background:white;border-radius:16px;padding:23px;min-width:0;box-shadow:0 4px 18px #20365c07}.p-card:nth-child(3n+2) .p-card-icon{color:#51379d;background:#eee9fc}.p-card:nth-child(3n+3) .p-card-icon{color:#b3621d;background:#fff1df}.p-card-icon{display:grid;place-items:center;width:44px;height:44px;font-weight:700;color:#087f8c;background:#e7f6f6;border-radius:12px;font-size:19px;margin-bottom:14px}.p-main h3{color:#182337;font-size:22px;line-height:1.22;margin:0 0 8px}.p-card p,.p-main details p{color:#526075;margin:0;line-height:1.6}.p-card .p-actions{margin-top:18px}.p-faq{display:grid;gap:10px;margin-top:22px}.p-main details{background:#fff;border:1px solid #e0e5ed;border-radius:12px;padding:16px 20px}.p-main summary{cursor:pointer;font-weight:700;font-size:18px;color:#312776}.p-main details p,.p-main details ul{margin-top:12px}.p-cta{background:linear-gradient(112deg,#2f266c,#126c7c);border-radius:20px;padding:32px;display:flex;align-items:center;justify-content:space-between;gap:25px;color:#fff}.p-cta h2,.p-cta p{color:white;margin:0}.p-cta p{margin-top:8px}.p-cta .p-btn{background:white;color:#3c2b88;border-color:white}.p-form{display:grid;grid-template-columns:1fr 1fr;gap:18px;background:#fff;border:1px solid #e1e5ee;border-radius:20px;padding:28px;margin-top:22px}.p-field{display:grid;gap:6px;align-content:start}.p-field.full,.p-form .full{grid-column:1/-1}.p-field label{font-weight:700;color:#29364b}.p-field input,.p-field select,.p-field textarea,.p-search{width:100%;border:1px solid #c9d1df;border-radius:8px;padding:12px;font:inherit;background:#fff;color:#182337;min-height:46px}.p-field textarea{min-height:110px;resize:vertical}.p-form small{color:#5a6576}.p-filter{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.p-filter button{background:white;border:1px solid #d7deea;color:#423286;border-radius:30px;padding:9px 14px;font:700 15px Calibri,sans-serif;cursor:pointer}.p-filter button[aria-pressed=true]{background:#45338e;color:white}.p-search{max-width:550px;margin:12px 0}.p-card[hidden],.p-module[hidden]{display:none!important}.p-module-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}.p-module{border:1px solid #dfe4ed;border-radius:14px;padding:22px;background:#fff;min-width:0}.p-module summary{font-weight:700;line-height:1.3;color:#332679}.p-module ul{padding-left:20px;color:#47566b;line-height:1.63}.p-module li{margin:4px 0}.p-note{padding:18px 22px;background:#eaf7f6;border-left:4px solid #0a8998;border-radius:8px;color:#284757;margin-top:20px}.p-tools{font-weight:700;color:#087f8c;margin:12px 0;font-size:15px}.p-card .p-btn{padding:11px 14px;font-size:15px}.p-map{width:100%;height:310px;border:0;border-radius:14px}.p-main a:not(.p-btn){overflow-wrap:anywhere}.p-visual .p-card{background:#fff}.p-visual .p-card h3{color:#45338e}.p-main .p-contact-info a{color:#087f8c;font-weight:700}.p-main [id]{scroll-margin-top:130px}@media(max-width:900px){.p-hero-grid{grid-template-columns:1fr;gap:24px}.p-hero{padding-bottom:36px}.p-hero-image{max-height:370px;object-fit:contain}.p-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.p-cta{flex-direction:column;align-items:flex-start}.p-section{padding:40px 0}}@media(max-width:560px){.p-grid,.p-module-grid,.p-form{grid-template-columns:1fr}.p-form{padding:20px}.p-main h1{font-size:36px}.p-hero-grid{gap:20px}.p-card{padding:19px}.p-btn{padding:12px 15px}.p-section{padding:34px 0}.p-cta{padding:23px}.p-hero-image{aspect-ratio:1.65}.p-crumb{margin-bottom:16px}}
+</style></head><body><header><div class="wrap nav"><a class="brand" href="/"><img src="/afl-homepage/assets/logo.webp" alt="AFL Institute logo" width="100" height="100"><span><b>AFL Institute</b><small>Analytics Fusion Lab</small><span class="brand-slogan">Empowering Minds with Right Knowledge</span></span></a><button class="mobile-toggle" aria-expanded="false" aria-controls="navlinks" aria-label="Toggle navigation">☰</button><nav id="navlinks" aria-label="Main navigation"><div class="header-links"><a href="/" >Home</a><a href="/#courses" aria-current="page">Courses <span class="chevron">⌄</span></a><a href="https://aflinstitute.in/about.html">About Us</a><a href="https://aflinstitute.in/syllabus.html">Syllabus</a><a href="/blog.html">Blog</a><a href="https://aflinstitute.in/contact.html">Contact</a></div><div class="header-quick-actions" aria-label="Quick services"><button class="header-quick-action" type="button" data-enquire>FREE Career Counselling</button><a class="header-quick-action" href="https://aflinstitute.in/corporate-training-vadodara.html">Corporate Training</a><a class="header-quick-action" href="https://aflinstitute.in/remote-it-job-support.html">Remote IT Job Support</a></div></nav></div></header>
+
+<main class="p-main"><section class="p-hero"><div class="p-wrap"><div class="p-crumb"><a href="/">Home</a> / Explore our courses</div><div class="p-hero-grid"><div><div class="p-kicker">Explore our courses</div><h1>Find your <em>IT career path.</em></h1><p class="p-intro">Discover all 20 job-oriented courses, compare practical skills and access the original course pages and detailed syllabuses.</p><div class="p-actions"><a class="p-btn primary" href="#programs">Find your course <span aria-hidden="true">›</span></a><button class="p-btn primary" data-enquire type="button">Free Career Counselling</button></div></div><div class="p-visual"><img class="p-hero-image" width="960" height="570" alt="Illustration of a learner building a technology portfolio" src="data:image/webp;base64,UklGRi5BAABXRUJQVlA4ICJBAACQRgGdASr8AvwBPmEuk0ekIqIhItMZ+IAMCWVu3NK8eEqTovleFFWmZUmlic1+j/gd9TLPzn8j/iP3J/u3wB8o+C3rXxP8U3+DxI7C8w3nT/f/5L/CfuF89f+H+zPvD/rX+o/7nuB/rF+yHXD/eL1D/1X/Eftf7vH/N/ZT3df3D/cewB/XP9v/9Oxa9Bv9uv//6837wfDX/Xf+t+6XwM/tL/9/+v7gH//9tHpR+TncX/jfuA7W70j7X/vF9bmMvtI1PvmP2w/Of3/9yvyz++X9z/wvD35m+V/4q/YR+U/zj/Tf3X9wvzO5VGcH1Bffj65/vf8D+83+q+HX6P/deiP12/3XuAfzP+of63+3+ex4iH4T/q+wL/LP7J/3f8D7wn95/7/9H6Qvqn/2f6L4FP5x/cf+167Xsu/eD2a/3CHNHRyTu7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7wC04SmzSBe1d0aSThLOkkYSvp0DR0ck7u7u7u7u7u7wC/nrCV9OgaOjknd3d3d3d3d3d3d3d3d3d4BacJZ0kjCV9OgaPSCRhK+nQNHRyTu7u8AtOEs6SRhK+nQNDc4O919NnyLbAJumFrIKNaHThLOkkYyGp709ha8EjOboqgRD3p/QfFd3d3d3d3d3T77PP+LtBohL4nQozuiKJtZOq/K22NK2o41XpLya83xcZsK+ugaOjknd3dQWZYz5fKDrOP5du1JBzIz0vcyrR6DhOVJG/G2DFCWzPQcPFBPeg4eKBtPRENutj3TJGgEiW/8ixXd3dPPL9iYE74oKoTk+MEevVZaBq1M/NQVHsYwP8Yj+g2Q62BrLm+0eD34wSSRu0VeST6VcUJVzH7n9H0Lm63n6WfQzg6XFon/5OkzFitW7TjP5gXTObGKWOjo5JPPVq9uygPf7WSBChIbgcjmBwz4+iNgbYALHLV0kR3/cP8LQgUtxqvrfYOuvWzv3vmocAyzyD44XqxrGXcpksOg9SkU1wOtx/fjGBtQ0RfV0m7/eJ8iyuyI1CLitT092U+uE+67S4HBx8wCBOKu0dOlOEssrJDFkcbCNhLB//pbPE2QIHx8xDcUm9ER+MGGUtGSzmdaTeiyvgOZ2d6LuXhnUhxofix22XQtD/a4y3eGUxxc5JJgD2Q2h1dAv9VFMnq8nMr6EVwsjpVWtkjh4vZH8Jb2MqKHtZnMJsKVNOGBKEH0765gT63gAkddR1GEfRHRoN6ficqC5HH4IhMbclcOAaUJsE3LFOulkd6aXfAS/os10jptw659a7mjc6SBChIzQGiI8kIdJBik/E2GhrIHPf985yObMWzIisLDkoxuXzwwqjPk5WNBqPSRR1cErfV7nfwr1zAmXvUb+ILXY4R5dILKNtSAJGDmRsXQui2P6EUGhalhJ/l7keEzzmEpGLM5qvrakh150vYmsj2OJQST9XOBPwC9SDE9ZBFLQGSk43Rgv/DBdZIKFY3T0pm2lairiCrKGNALC1aSKnIa05QwGkY+Ub5LdybkFObSuraw6+V4I9bT1uxXFUytMY8MiVMaEOtwtoLYySTI2yd9YthWEizHF24Ja5szI+Y+6sbNA+P99SY94kYDTKmHFw91xL2WePvoCTS1UxZtBXnKqUUPLTzze7whjho6OQEyZ4meATlQlSGIbzv808tt+IiA0XIFZeHj23dki22Mj9o08K8HtHAJ0AoqofneTg5jjOPIWrGk+m4R+sm8fh4uz9C4/yIwXiO/VO4q/NkTlOAwYPpxj+SThLOfhGVGqyb/wQ9pQSxZL6f0R6pcbY0gsntKOAeD6jkb5fZ4v2Znws/8KXwsOsp+APDsTJ/DAY2a5oSVHLEOsaB7hyXWuX2E3znIRKM9kbFW1N7T9WQScJbTXEjO83w+RbMhDhH8EYV3xk1Ryb1/teO+4CA3k+p9NCXtGEn9aR0pjYfnMpVp/vGYvxEERWrbXx+qxlgTUkxTRTwwEYCDWcUg38Z/HVFqypAyureaI/Topa9BIoSeFLQzOwLWpGrO6PxGiPwu8BbZTOsKCmq6ugaFNEKKKCgoxuphSlLKtX4Dn1tCWBfRkIXbGXohnNAA7BoRARp6/49PeXRPcN5DUbzuN5sXH9fjvpUvioDd202Yr0nPmJz9nd2LRDv6HIBBpwQLePbFR8IPNr50qa5pF56m5460bOtGZjrRLK7kK6lLtGneOQTu4gNPa+S9YdZFQW5y9fpgFeohRfe9PFG60sRbdRzzXL4X4IhYjS2MjeIkXj3X0hT/0ilYoe/vIxPWExrdvM2PrSJnugrQxm1coGhb89XZFxHRqNn/2jHQfcBaMlzf/ku5aa9IYG0cPI+3sL8CJTR/c+iK59nbI4HrBcHh06JwrJ02UjrdSSekFoeKBv3tBP2nUvYi94jAx/6fygsmCObN7zT5hW4MpoqzvcHjM7uomVfLQwXyo1AhHKdx4+xVHGAKJQ6QjMtiDqH/nThedgboCwQUGu65cLTAiTIQ58csRysn8b9AdlTXmrjap8PZNZnGza11/bR4p5xbuPHGv/rLf9vlgzoyS7vF5Ro9EssR6XlpUekbP4o8sR8yN5kMnVOZJIMR8+ry4UcdInW6khKMbBrtOt7OjuyEZUq+CIQp8f3vYLjUGrafAi0ZUck7u7p5u4Hr5i7cSLFb3SuNINOdwsyOLCJ6zT/kpFBRQlszJJ6ZAxBOB9PZ3oODiLYLxVx+1q+zvQcHEamn2JEDrmSFqhP49CtZncFIF8/6gpJDIzf9+WJPiRV2JXuORIGBDacH1B7PW9C/czF+qAvVi1yUz/PCcZscqJIVm6Ob0lXVgJvAaUlBXKXw4iwkJXqj5b08WKgiiVtLqrdGzqcA2OFNzk//hDm0lcoEYeIkvPo9uvSpjtaSTd8HCAOA1UlvkkYKzjU5yJyBgk4UT+Djbb0oA+Br4W/R6vxhSFtM7fU7eAq3OAg21QjVB8Z6Jf9ZrQffojDYKlD4HqBoWpwllpY0Ml3YprcjHUlwbzSNuRu/lRd8P0h+ykGLrC85fAKbcV28l9NrKEqRKAoEkyyIVcceYeYWNACMAnN8UaD+3XP9h2uBaqgbRyTu7u7uaBec98hFfCH4szrvkgoYuTr/kZvsQGsNW9zrMMQLEpji8UIspb8D0bCp3Rf1NIXWm56SjkxkheYc9XqYu6NJJwlS0QU7+H+Lh1RvqcKh/T/K61w6ibk3aKKyYSNAqobROVu1kAJ52WhMb86mrP3wfBubzJboF7Sp8Vxg9HGQ6XEdMMJvPDbGUryGvP7qzkDeqaEPwL3Nc9Tun73aiDgL/C5J7nxeU1/blof39dxyMokHnto9lXPbThLOkj1hn/TF6JgvmbUKjPnTmQPqwdj31O/jHHNWA1d6ATVCsLRoP2Cnqjk5Egih5kk0ZKyLxijzqMZEtKIYH4LJIwlfToGxFiu7u7u7u7u7u7u7u7u7u7u7qGs6SRhK+nQNHRyTu7u7u7u7u7u7u7u7uYAAD+/n3BQfIQscNDc0UEEw6QK4EHoMohPAAAACgFhAAM+nuNgfTkA7ggh6NgAaYQ6gUkmLrWU+PUPThzJw2O7eAgtqA86NvGmlht11qbztFYjsBANoAHvAyAAiZak5rh/VAoQOI4egxOem7vWzEARmfxhvXLgXkqgnlPIICVHO4GB8+WS6QWp+u/nGUPx1sK9IMntu8nw9xbfAGF8W4kEw4Ze5UYU7e3H215h7b05DBa4LrpjYu4vyLDdfwIFsdGunHq/k0eyKlVqZF+21DyPfHRPHAACeFK/PT1CsRyrniACa6baNFXOLKjQfmvyCL7R9R3fd9atziedfE0GBgSf6qgc805KVEoFN8/6tven3Wk4cpyIErc/MxDbLGjgxdH3IEnjaLZq2TBWjW0FpG8wXLr45haJAYRFqanAmRHhBpY6GulWLA7pcyQPlIREN4ZLdfp5Y3pe883zuvKyyJ9cQAP2pn5sAIiTUVJyY8HWGwoHHRZz9h8opS7cR6iTKUsWxBY5Bq+aQjiPbB2ojNiHx67+TOwTFdm/LjMljFITXk7wMYYT/IBMopXuhJD7gEQkbkS4XUnNwdSsCgshSnn9G+ZR0AgjmNiDPXSCzf8Qa0oUYDDT1mm7bf0XH7QQK6akbWKVF6DYyUz7dqugxggIZYU/pAeCaWjR7fQawCDJ3IMXo8Ri2u+jl1QvvGJ/42MDGhLy82g4VAAACOX8D4WFrF0+xMF5S/CQgyFaJVl1+7RGL8kDVdtcD4Hr4gLrOp0H+6XXn5eV+rEXmjDn7tp/nqc2OkrDiHdbCp7rodvWIPv3/7+uatVE5NhTNpho5KQTu/sQnnhK5ISWnTAZKGGixZ+8AXCn/4ULFqhpx+T+v2yyj2jbJfEXKLDtSVaJyKjvMSJw1zKiP5b1vqUuDK9cRw96yXtXD/mTjzTdi0p+C5FuA6Hqj/wyhTXc+Ha/SBudTkGG03SGmoZDUGdrHdqH/iqO/iRoZ7ipZMqtNFHCAsphrCycO56cU/ZQeg2aNsxDI3xKvCebBMdjsgMcAVyAx1YOIxS88zw5OTM4BpkMZ3+vGps62H3OBxeveA9CVEhiCQ4J2sEQ952L8et/4CpQYi8sDZK+cET8kW1GlPwri30zqHbwc4UpsgrIs7c71U9tuqSjA1APpl7tThEbMzV2s6KCyskQw2xD4DGvnw0SnQVjir/NuKE9uEebR6P09LW2vQQse21g7D4SbHN9MKxm7GGRnfpM95NxCtfhi03q4m4bnGP73tBnbxzy/6PFhJ1Dd3ctU/5ts7djtL03NmiOAR/jriGf4VQ+3xtIL+NfDry3akrbmRR9//04s6ZeLeqziR/F+JAuZruN2Zu4d2nPoeLDgFr4tsKWQ0xy9MRWQ7tPETKpf8o3/TEbATu01NatP25Rb9uMn6I60CqbmP8rjw0JPOgVh0o1pY+F3p4QAFngP4hojiHvQKX/ZapjbzdAetsMe3XdDFPyWAmqaP6lkIf1vUACES3hcIpuWxX0h5C56NAAAAMpIEHJmjidjdCDXYptRfEswpXXy6KwFVrAx+nQDL3ZGe4hMxEi16MtFOAn1fCo7lF4HIKt5erde6xuMbmMld1m3WtTKj8qk5l2MmgZ0ExFAG96qrOq1RFu3tiKybwxo2kF04NXvcgGohoHio+YqGW5yTYI4Je6Iv0z4GHGDhZA/MsNTSl2tGh5QkxAOMkGSfJRnQQd5w9Pikd9jQsTHAL4STAwiVMkV/WzNfEr4nwsRMaacNaen6TvQfNH/wA1Kf0vOCShzMa6nLf//jVOeNHRHK4X1v56DPscL5T1egx9Of5q3lF1KlmLe59FEX3BNRsn8iwMRzOz3DYbKSL1n5j8MQHSgf7EtAzS2de0fGYDt2e0kKa+g9/o00MAbzjAV/l+Dw4x0kObLClv8yxU5UGmJJcdVIYMJfcYS4h3bfp4Xwew8+ynLNmmenVv/+GN2zjKYdVpqZPXGiZsxWF6K8/zERaycSvZ/8mMIawETYdLuAF6r3AdmENsJ4Nwq8HdKu1lEQBhvMzFH7+maCpNzUXvSp/nbC2TrZVzH2PDIOo35B/7oPvP8mEkbLRdsqLx9vPLQwfodnizq/abRj2+If/TyVTWGSU9JEpFxk7HiGjpFlsOo48QGBhVgVKRJGK+L9HcRSXWhvnZsDdOevqT/JXzYP8gvTIaYfBA6xAmZ9SFuhgXv25UuziCRUOKrx9M3w7IM5NWIGTF/n8emGKXsZSRFaRmvBSOtYrU9e0TPMIFNmsY22SXe024HjP0rXRRr8q6y9X2jfBpzZkF4BsWpd6inthoH5r6umQHdDhE01sU/p/13c3CDwUO+Vqov+EtwJyk6GbYIEeuMRUh01ffuwVaJ7k0W43U/ohTitx5MIfP70b6U5EFU69g/fV73msehPNr1bnZgA2smP99ufqRG4EdGLcxnoevUtitkX9JarifkJFtp07l4pn+SZjeGyP/XQJ2LoJP3B6mT9j3TnGrcB14mQs8tl3BdNk4DOJrzffNtYWz+ZSqhRNJWWS1Cy6xs2gZyr2qZeHL5jp98yJH/Vyb7RsrFz7JIeepMfgRp0VDVeHtwME/J4ywZJYBPta87H9Gb47A6b3ou7E/dQP71s1UlOHwOs9hxMDvpRI8nbtlg92U8D3DBpsLsdQaJlyEHII/M4Jfe3aYbxCEQLnpsMfkAJ0SI5Jqz/abeQVblXimimHZreGnCgK1/v1RHhpDMCSJj4j78aEtqIOl7W0jg21mD//qMFPZSOm1dlXlzWAuhnZbsleGGQL/Kz0EShpMCuNDf1uzAjN+P3ZAiki1cAunZhKrnXLYqm1ZkeSWkUwpW3FtKvFbLSRyoPB/44eftzDXLP0RmL2sUwWyvib4if/orq8/aKuhDbY4yNfeJb5C4xQwOMu574fuEOfodSFwOunFO1G3Lt1Gh5Ko8Mad0ZAAHNUc/7z2ceERQaBL0z40fHy0+B2iJDu+6Y8SmdAxvn3yAJgsMywIhV8Iex1RtfifLnuhNR4/NVLpVCTZw+RqfA+ZFsyAWXibIMDDzx1Rb/fSE8RagmQJN76bFYcDEo18ow/Zv515MPDnCADSrks11YTK2EHEh7BZ2GAZuJotBgyUTcHMK6BkX2y92lRxDt+L3Xk3kwN3CL52Pc6fmIrBeWtn5YmjVhr8mEwt35QBRQb4o9elhUQ8lmyGMgVLyarhHgxSXetjCJnbsKlRorio3xu21K1EdPHPvE0+Ow47/hkNDNGVuv9Y14P0SvKqVp2H0tAxy5Agk4uu9//7ehNC4OyK4UPjBCLk8Ebfh1swAyBMCAQEh2j7zXBS2D7+3+IV1ureanZTGITiLVKsyizfyDcy/mXhM156TfPFfSHZT9LZ/xHlAp3NvgO23q3+LOfJwvMNeMdFvHvrCwUz/lHfqjn5lusbDiT3A8/XE7nLb+om0H5ZIwNh+wnMem4IrzkCBJ7V2Cpt2URbURY+sNZaRHZ8IhhiCXe+3LTQEftxVM4HOVrfb1OeYMArgi+0r5/T8QW7cANCyG7+MJee6MhONbsbCQRJe/NLQ0rflFMJdBZH67WPyZlJ4mpBCulOQIY4TeG4iw7FAFGMnfj/Rgjo4fbyl6ygi70+jJoH+wRLC/FKMOBNzEvChpJL8HBACN1fDGcKC5Z56w16mVoVWSfT9S/OHwl/sXQjigeb2IxjKbgfAh8A47naaBA8cvbPe9/mVlMdMYk/7EMVYVhZy5U+d8u36ddcrz28DSkAp984d1mcV6rcjrybRKJ9bJqpu5VRu9HOv2NATv0dbWEN/rh16ICH4Dh+QvEZ+87nppQBif2n/bZp/hGBBJYu3RwlgFWXoZwbWxJ/IVUBpigiG/++QfkH6WMsiS9rrdelHJPEvcZiqK7xWlst8RkEWNhZP6wbHyW+1h/HtgDMkqdzTyMgMFTfHkpEwa25ojU3r91yXvwuOMD2DBULFRx+Ug8FTpP8ODxTlVrPXWZrfP7SRpUtb7Ha469y571TQDpdFytYqHuBXWKaTkN/TfnFHK4VMoeKrIB5JVAhwWlhnhJuWXaTPHGlu7KWOpKeMvm/e1Ivnl+xV/GnKaEwD+ibwJVpp1U0A/AkrhRKxsoU3bFIfey7R49xWMlqptHuWV4I69Eeih9PXdyNcIIhqH0psGkr2VDFMMfZvOybtL+6ju0BCbEwcDf/sO6Mt8ggGslEnWo9ORNMlaaP5CzShsafO/xmRdIb5vYKkJplY2pBEf00rl2++0SmLQ6pKkuRU/RTsEZ8aKnWOB0/XR25xuZzQCPGZPm6pwOFlHJ8jBZMCpdKMhvXmBBk4rDwiGm5bGO0YGpf83V+sc+vXaylP8Z+9RZEIGwsx/Cgft7u/SquFXj8OKMNUZHZh794qGLWVFEXJnhnRNL28csjqswB/4aLBEh088Y0z7XEFic/Ow+3H/WuhgJFFiKIJ+haWYRO/4vm1rqQ3Et5lN3otwVFOfV7HAE7TUh/pjA7STamRSoHrKQYZps3YyhhA81ptJB/0RClhHNEtMIw2F1ZVjmnL8P9ltDC52v91kJWN3pAFUhOkyMg91OZ9MV1FPP1WragAl1l2+uQdVcnJudkVFTp8PLcdti6AG4U9LWYNan0j6mXaQzBpt1AxD6A10hesqtFAd76MRVWc9tYHrruAf+/EWqC9kDhqNU0L3RIps+hW9hglN2K+6lHKz9AML3d9o2CMhgpvLum6CYWas5RYn9Ptk2xR+Pt24A0/bVQGh2TGZ8J3DxhSATp7NhK2k65NyUXLN/GONUy4Ef+0prxgIEebOJ8jVEVsbmtKiz8WnJ/QALHpK4Uo0VHdRGzskiDKxymb+Bwd9YBI6T+ss3+PAQadT3g5rPwTx34NF0gpCEAYF1NKpimHkfsQfsImqUE/wS/DoKg1drdFxNaty+PqJdeODHodRdwalsZe4mxcdiy+ucW3TlDo0kqLLRmi6DZT8ndKQ1UN9OtYT/Eiw4J7lGrc1m5V/ntNmxahgoH/Rj675kgIxJ9TofZhLSYTGurlS5xzk8szHv7g9JKQtsi8qOljNAj9KlG+rW4AWRHObamseFq/1vIfJJKwOJVlt+BBBbHIQkoxcx4J7wRuMpeArFp4oN+s3y2EQGCxO6a/fUVgkK3xsYjBXZT+czUgPzii4iU/6Zl+hc/M/NGa+p7FxP80RlIn+h+EG+ZZ0Rm13a42h2Ii8timp/pss7eZNM6cPiLokCpmKPyBlTYzY0M4OBIHcHacCBEPdU1PLtq2Qwv/I5KyXA3E2RQw6ScO9wWkmgahgzUz5njkBACZkWkB8ik+JfwDF8zpIjhHmWwrfw3Bs5MaOHdUVAq4mgrFmYe1FSYyIqIYYd7qP8f05sulxeRnuOpWKCdyta80bXI+xWa8OfmnxrKF6JOFffohzy8EyCnBOjcjPvcnW6vAhQaw4yTR8emSDOLwz06UiT7BbY6TAj41xMviB2oCUlI7CpzppqL0rOr01iwta6MeP6roVUtPmDzYaCDOlwoingYHPpB2DFtui6EOPQmTTxDWZFtUUCt1dgFNrNBMNBI9S1m77RkSgOgEXBqmQfHD2MUFPOQKjNy5ihspWwfehAndqKP3Wzw5NAQLvL1hm/LQ3O/1FrloX2Rm3pPXbBLig0/q67lY6r9cpWnM2j0loG1VU7nAJO6NwwqU6OYvtSp1KvRvPAFs8rp6K/Wayxz4KnX/q8hH7xrqjCrjAImnfZi+ReWT5/S1LsJtY6vNYIASnGs0BjjTXD7b5r+EriScjw2plrqDIy991bOOAhLy4trRL5Ke+cfOz2ACnsPtrNawVU935N9A2w9BwaQrjU8xJfkWG471UNeg4glJXEj+9HWi+1luobLHhsYFy1u74PPZ9y05WyN73ZLEk/lauppnKzDZ5ikMaRFVVwfPe42UjXL/yTkJoNnC3Qj6Y63saEwuU3zDlXfpRr/01YuuxLT8Ac9F5OVivaPVaa8HsVYOuOu2r5hXMVMpULiJDalsCg9GiEk0d5dcvjGa0aZOsZUmFdCNNfJGzD6sfNKKFlli7fDcwcXMuqhA/yZTE7UAiYcq4l4lzyePkazBceaXP8lx+dWwaXH/ajiBriRKoWdznVn/+Y1I7LaPvu5+Rvdk+OmRT4qRxbLqkwsuTRFJduolqgX5OC9jM2BUpk+53P7/YBHX/wvg7+DhoLoQN5WHMjHrLiu2yrHalifz2vqrMtKZorS0PsYXWZUn4s/+s04fzopBgs5IpPC56fWh/rEOLoL5hWlYsRs+rLcJ5wKrhn9gMAtbKztKtgL4lkyreA77kV13/1V1GDHwdE3GuhCgLrYsCUVyYZWx1EV520OHoTEmb9kczVXLUfRJQHyRFMVqetbeHwCfWBrBUDh/riofufDhZK9RkNA0+Lp6t5bv2/+4HUKac/FQhpfhjg+xtdlYDCidMLXM8TSrCR0SSiiagmX+SDLzxrC3qIXm+iI9eABA+lRb1wb8JJ5yG/hGaUZbN/+kM9qEZsQ+ORSjHvnR2+WeFIT7E32BfIcnc9rvfF4VD29yYhD64RyC5QE5v/R6Mv2WyXSOTdkBsNZTGWl5x+y/RM3fQubqvdMz4rri7VXZixhGzw60vaYvnyBASCN/aNr+oRGW8xzHsIr++DYJugLoE0VtiHAr5u54LHSUittWS/s9Sa0rqjpuF6QXhvANYMhGunB5NBgXNsoVt1uRoQ0wS+FUyoqf86zaiAH5MElpx0GWIfArG+oWG/hFQuyNFZKvHPiNYFzWSWPMQyp3rBWBy0rV2oXX66+UhOq+jc4uWhWl46mJX9CT87mkck8kRkiEk4gk+eDktv1IEuT6WvSXK5kSp/Nhw9/qEvBM6b6VA9DXjiWRkUHwRn9V7UX98AXw2qqUeye2TqBSnSrnGtaTwolExfJH9/K86qTC8xbE064xDpWHORGHfQbEDZj7IrHcp62mXu+wz9VBKBPrHPn1dqBJj4La8zAEkSI9XFMntDrTijeF9vtr/SM2c7nGKacN1IWqs73LjwtnK9U8qN+Z6JXxoQXRvd5Bcof4Vjai4KE6k/7lYDlXYWVxUd9tYRh/60a7v8Lp0RMfWftMdE4nCvEzFjUW/cs0pFsJ16GLUQtdMQDp5XbLK9Z7c1AtNL4r04nBrFD9MMf02AZDws0p5RmZhRB7gbOtdqAIbe0+h9AYfK/ai7ck0sfaBylHtCKIEFxK8VsZ7rgjgffuUVzncCbvaXqk5gKQgYk2IoLOqPcofN9PREoHCrW+WvpVNvPs7TIP0YesMtFiVzhHurYNWx3H3MklX7tjScZq8yyRSo/rbbGXPVrsrYNOi9kvco2sT9TM0OnX5r+ntjmgbURyx9iNDQtdyDQ6fCGqyJ8wNcseGwIGTil0OAsXnlvyDaktoL5ZR5i2WG1I1NIIZmNtMlCAP2UGxn6D5T0uRvi/uoEvmxLkqfO3hNbUhFLQju5Lx7Gov0Vd5/mp6HV9zNuV6qRCD807v/LG6EuQSlrBPAAcIRSgxrDIjsra5bbUf5RxiOU4KpBviRVnVV8OX3E5BjFEV2B+ykGjFodJXGORlKd5gUelqeukUmJOPfnPt+SFB+bz7KuujcPeYTtaYBy8Z4JUE3vZJqBS8Uo5oBRK/7qbqW35UGYrk5FJxt4vhD47olvy5qwoUE+tA/henne3ufvZUWVx04YxuPkoYjcuI3CeTTeHfOgAJdN7bMELEfSfH+XyWNDJ/zJrC9d54qzRU+65Xv/DZ3YOGrTVqZiY2RT35jYK7PatqP0GR2j+cg6YyJuZ/Uvg3DtdfY03yKH8ltNrmQd2gV2Zj3STxGq8a/12Cp1myZsCqcZkwumVmg/NzIdxjFSAmYS44pNIKlVeXJ9xf7nru3nsqkk4/UBWexNyG6fHXfcgxN53hMPnLOn123nDTVmgimr9Nv0qGpKq3QnaPFCwmV9gY7O7Xf8NZL97gVFeyAPd2opipcN8QByZYQgamIwzt4mMorzVEoMXm+s7RbeNZcKkY93bpuugqQ6tw/xlqrQpzVB7BZpKgAdbVuuxotBguCg3QYPBdO/v26XeEVJ4kFBMXk6hTByEjJa5y3hmbZqBWlekk6+DmXpWufajTcucF+hNZTcCiWlRpe51ZQDIbsgL4RFP9hnlAjObgpGiLnSCIycJ9c2qyW1yqhwfCwSuuk5M81O8ja7ifuKqRBUieKCPkoA/Bhu/x7JjVTajlQXjscoVfv05IEI4O1tY8DiptBiFMM3qStr01LEJTzfFHbYEC90O49uL0s9A0XtkKsklkHTfNHGer9DP/R1kb9smObIYdDe62XuixErOP49NyY/8kOMSO1Z93A7rTmlCgHQyTJJZ0BNEl/9og/etcg3XTCY2QI+yP9KcmARdMWzHtBcKcMOKOnrnWYlBQT89fjFH9cnCkwmWOBvriiw1WO9Tgg7rx157ZssRxOmIAnQS9eLiTFw4xEnK6vPuIKCw0j0oxrxSR4A+GoN3j4AuckByN5+EDPV6ATTFPY5QuoJ62b1T2epJpf1KLXd4RKpMCwfXz733zKR/byeq1tHfsnWVzMLZfutOIWbVh2NdxsSOKfKw01IcK5akMW27CaHLfqwa2hEoHk66Sm3+NItrvA7XAxFMd4H7bxZ0++J+lRL13BUAgkO7pc7IUsdkz8yNZn9GDWmJ7EBwbJ0RHLrH4k7VbZOba9+FXzP/QzD83HmEzzlRmpHdnrIsU865zLufS290THYx/dwrIZzRrs6ZD6wq19OSmCHXvANL7TS/HgYa7cgCtvjwe8D1diPCRBqzIf96/Z24BmFFdZy7ruv6zhA42+IOzBVu41Q1h0YuA0z4ptv/CYccrB0LxJHrl9T5AN46l0ntYif0t4jTt2npZk2jbJDHqc6Xfz6CZKRyyOooymhPPS0Y22wT/2gw39ZhyAd07/NIJrbOgeJa4dFck5I/7i1JKvY0Nt0Nrqf+8nEZEk8uWwFJeFLwhV2RSJ5vfHowEOcQNAhV/Mbhn8pgA8/JYCJZVTpTdj1tWuGT8ySCH7v0AG9ENfGwbL67JlwxmCGb9w0XQqnBsQ7iEIAwqDjijTING09JpOLTHjb6LI4X9JiGb3E1ntMOS9gFgoqcKG0EKrSihGrbqsbtSAOcyVhZN4HvlnmO4R2paWEx+WxPIg1hJBujZxbMuiitv7TIVYJw85a4CbI9OK+MsDZG3tSvUw1okEFs+hT0yjcUxok+pikPvBnui5wuQw/rrhy4WEs2S8ULVfpXvW/Gs10YlCAd0bKb92vGPV3sOgk49S/gssRwlEr4Wp4LGm1XVqWV8eBxJXH+8e89zVNIvSqf/lYdw5+iY/+PD+FjiSKIBrPujsSd9KjgLh1vz3X4iSke6pe6g1sCKmBAg3TxS68o+r5eyV+nj5wMAQsB7gYsB8gI1NPFWfAEsNTCTefhesWV78BXmwfFSk0ogQzEZiznav4j6QZ7LFfocyWFEnVv+CuGROtJLzFT9ahfpu+Pj8QpV6nsWVkd06SkH22C/uqfL8A9peanXR/c13lM9qO1tIIicGTRMszWcXUzCRaRa9UrrP59GdCcb/wY5+2WFt3e33DvKpj0AkZiv7wMz4nZhIoblC2SfUNlBQ67bekj1rC0RRDogsqwDaShv4x18GySB7M2Fx8+qrL0vxgVRNbhvC7TrNkXmZVETd4okxF+ejg0P6TMRDvw2bTKuOs3pKPzg54Rin0qPRK7RsQGgta6k87uvsfYqw9HSlJ5FW8/blHC8i9hQu3RHziwGSwsP6eP7BHc0fdQSPHymILnL4w6bJpzxgOi7xvwEY2smqDKt0czvZK+JiIwv6bVjVONI1hEpcmrLuqCSWaMBAEjmUMbx+tr7pg6acMp/JHKYl81QSIIzHStbun5Njls/iStRbkD2UApS9X7qmCGmOaESBofbU6bu469PRsE+pH0revSFIvn4nMQeraCbXKpg0eofbMUKfCmT/KhI8AmFX7q1RrHImm2TnuNFVGRcyYJsrCimvcnr0KmDsR3Ue/8nZa6MfXfVUSvcgYu49H4jygETsow46Q6WDDwidhHnN4L0KzKgre25nz00U2W1dPojbtb5epz+Z7Hybuk/uillS1HgCfxg7eR9GbAykgMh1yWjP6rTFYoG1ZDg2pRa7GYRYtc0zyAB6fxlFU5DrkQ0zCyjzZ3+VtzhpdC7csRvtgVw0NE5ckLrJoZGc6DpTI5soYC2Pe10YIZykJSsUHWajACSZNe/8olhadp/iH+Vs9uxDo1pcnx5gz599J3vKKj5Q1yR8tn5AiSN3eP0bJuZioKvQ4aSBMOUVAN+h+Mp55ahbEHBK7nZ/jV3E99Qu+2+tzVPeBh9xHLoO+n1YRTh8cJdOhgGPHiv/UMzjrD0Uw2NykZihCMI/VfjWyZDHRc06+kEDtfMabMnq5OB/60LMToYMovAeCybWxKb7Ooda99Ltb7tmJk9L6h4PJHgFujPTY7ULIsOLMiFQPYW73jR33ojAtYS25aI/zBZC4rxzVtUXevqyzsnfzcDjpMc3SMLp/ZWNESQ56fX2c+tbSTCsQb47DE8MRpf9wQNvHquGX+Sb9rBTDOysDkZcAwS7Cf+RvnvOwt8LaOVsIyshZ1L++TdRzVJrl4iQ8KtvhrfthDW4Y0rX4bbUnctmi6qE+yC4u3tkLOnBuOtH1rfhb/eATxgBXVhvju3xIt7RDTAUe2KSvACVUl8pFVQ1IqbhQUHnO7wiE70/noQXBTmHjgZGIh8ZJ7vZGXetPo1Q0n+FeNnCbiD5S6UQCqv0AzBJHA3nRiFWL37dQPAqfxCviuDDM0fV63TmFSdw6A99cbJH+CgZsA3mjd2hK5wDk5oVMoNKb0uCiosdM98+8yrDqG4OTNqb3QTBOAsbtz1A59jHzjeaqdvpHArSw9ZnJ/iGVth5usmDClzcd61/SaINdwq66rdRx/jnGzf7m1arH97nw1ZJpGwPLpVkL6Yz47Jtu66KgRRVTEAVu5LdDosX1sXt/muend9YiIPhNXhBASzClibX764g8jFXP8kFwQIWJ5BgebQ+WKS+JCoUPAIhQYbHgu06cqD+CQu/b+eHLmILXaJNGjpDhsNk6ZRd5DmuBs738e2itWnHZd+FXGrpiZhRobUwTg7htYffWwyYRZUChFWAs8kJlpTDOlf3wBCcutWrXWT/F4kd3AuZenzfnipsEpaFkqq9oU8w6DnDw9wPH089f+5RaEBxSd4HrGHy/CXH3UxEgBbcS6ReAhyzWXGhSzWYcIRbZKH+f9tFBtOqUteiGhy+UZsC9ZGhVuHRRErcufvaKw6Cfw2/TFnHM2v7jl1U2D5XBm5z4LVcLkSboIj4YZD0IDdOaveiUi0368J+OlugSzcI6ui0cqsJflW08cdzwLEJsNdmMnUfLiwise9ahlJ6CS8n9yUWkemHihDennWStsTYvBskMq6XjNWrP4ur7lrNm/IRj9e32MtePGkuUq/+pZxmxWLW1cWC4qBtkPbliJKmDpujMbzSvHn9HFbOr/O4AzTg9FX75TFgu7oFpknCRUJj4OluAb63sEmo+608yCh3CfMhQlRY0X8QX1yP74av3FXiXToDKCY4bO8t0VRBUqORz5fE5wo/erUlrlGTZ/d8hiByJLaGRzd0cZLAjkhLXN8tCNfTXc/VqnW1IMboBQ1ccM7bWIWU1pOpcQAANzQ9cLntiuMNlLIJwtpkvO5WswT6tGNIgNHADuYfw5YMCFOymioGq07isI84FlNDVIIMXP+JpOCw57uRqbuhubhlSdxWvbmMP1WGuhNwYnNdIVJOi3BY4S+hzdNJI1gqP2jrS1+n5vvwjzU2AglVdDf65HeNYqFXVf9mE80exc0stI3YAhIL9KBJLmmeqd3/bBFAIbEGvZsMedL6IMqC9XkH8qEK91jmnEPVGlMlK9m0QmGMIrvVdAC6G5XouZiIVgoSVBC2OLXo7nESP6bK4ABwUmDXLPbn4964MA1JIfU1qujCssiCn4+YkqTTGmHmT5wGDZY0a55RXx3iMyE2R7nFzLKDx7CpbXDywKZL0rCzdQ3D3R805Ikz5GuIokqt+fME6p8unUKGkmVhq3v+vNOnIXsPbQ9/vvwTZ56cjH+Ycx5yox5N9bvSKo57L//1K+NivNBO4YPXipX7Pf7BvcU4WFdqXyXuNB5o1gBEHlx5Rz9l5w2hzMQ7NWm8OaBwfsGxP/YGihGceZ9Szc4dOthjxFMLmfR08D/vPzv/j9eKwNo+QQ7d0cPQi4AyoAsJ7Rp3GCsQvRrrA9ipfP+raKubCMhyZEcACRSvmY/NmjXmcXF+eiMl2I7XVb9fHgKpb4Oh+DH0hqIYeLycGgVcyLyWnxAuXK2z6Ap4z/kcrFufhuwM69QfFVkjtA8RQ0icuPjZX1hsgrloQVivtKprssPYMJCaSvJcTnxaXpUYltiWkKKwpQY+z4y03qGQtOKsnHL7F5KQeSupfHm0rrV8VStaNU5n892IccC4M5HOC3XLcmFcbK3kKrDQsCoyoGdgwUb6qDcUxBOIlbo3tncbOLRTef+NIKpe2ywLio+LtYh2Nop9hBJPUL5fY00Jwg86DJw26RnBj5Ew9+5RVwX/3Vitwjtyn8GaH5s+srNK0Nl5odNKRWHJ3k/hTSsTBThekyybpBM/wJn6CsLy6+hCT1P2WytGHdBRDBf1g6x+SWs3PnhZJZwGDnxYfCLSV/EOvWRLMkqj3u8uFgQR/2EFZI4lBbutqEq/aXVh4gRxwo8I9Te/CbZ4avdJeWOu/vR69A8Cc6HV5kRFxPiz7w6A5VPwMmtJRs/X+DwLE3GB7AnN4Ey3PJCtH/IjU9TY9qxoUoW+rO0vuYUzL/OEwMP9dI7tmMCYGBAOVYgPLeEnG9eJ3NMV0o1qtyCK0WbsgQgjVl9uJniUN0K8+WJYHyCCHiysKDf9i28NAhpRIfY249Gyh8fC2NqygIGqmhrxOps2lmgeiUHfrU+rZHTJoZ5BnMeGzqH15JTViK6G/S/sEV8GK7tmvzXv3zeJdICjhk6PolYteZSt5j2O7Ezy1poZxF5mfgtZa6U4SPV5TEE+L8AG1yaIz6+qDLgQEAWDU2IFa2smZz7livhgUqZxVqcyocyw96LqUOcmMLIaK1OPuzEKzQoID2lCgxQn8XYXSVveaU/V69fYXSgOlgGiJYQaRJqH7v7B3h2o2SZtoVNydJ+YxSOP3+q2b/ks4cnTVdc37YLxOBjpf8O6V/AupgvkbJPcBwj2f5348BN7mGcPdGSvTYgystVCbUDymaZdY7kKvwRZc89TZqcTV4h/b9kPC/514JPJYHYMpNqpVEuH0a4Aky1ZrwrYHNFGNFZPyAInMZ0ls0NFb5FRp8So/fBiQOxKtEWo1Uy9mhm7+S40EpfYnnFmJYeSyzzBoSefJhfwTX+3py8qgLNQeaU+zaX5nK4J3b0Mtd2Ru0ZQhgPnH1FFGcy0ZG7e95pq2esX8zAcZycRNk/r3WS3Q9K0aMy9lUvD6LpXhcXwfsflvReLMFg6TqjhqTtxhbu10L90LrVb+xlvn4ngtYMeYR4Gu2uPL9mrCl0reTB5GbYLKvc9xA6VOrcCl18c5HcQ4IR4EnIwddeB0n87FFRjjDjzLEqiThbbDbrAF8DEAN6QAhIii4YvvLl+LUnxIUR8vkCbTYk26v7PkL3lvlWxIAo6A1vJTqf4d/p1SlvGmD12LpKnrpolnddjIQ9v8/ule13l4l+bcps55eX7sE8WtLFKTvh4y5tIleZy8WL35P1RKK2Hk4io0eocMmkrsyRC2R8NuvLPtL6XFAFjlWHb3AS58NiM6jIwwxtbssQoAAAAAAY14sQ0sjP9JmXDDQVgCZivEGbv/MRZ4PNFVMtCc+xJubfaS5UTJum/2o5utL2r5Ch6Q/UXOWZLh00M4zNc6a9D+4flqQ+FCdQ/3HwwBfWi33QABxNf5Bj52O1P8Zu5PmgEZ3JdMPoIUgirB66tBe59tWjwJIM/AQZMIEiYmlCC/ChPORz2caJ87up1nYNg7SMq4ncwmtkLTRsQh1t4Qc8IMTHCe4CS8Qa5K+rgfoqY1FIo33JAtNYC7hyVmVUCb0YeFbEpoVtLjaLeLcC+BfpAHVfi3mA/b3SGhrCmjXGXQaUfbDx9FFqkKg+CWq1IJcX53AxSw4qTYGtt2oK5S4VPC+zz17gdCq7vmP5tny3FsntUkGdzahE+2PxKFYQLd5JqeQtnF/hvQCliRuAAFo/p2xyCwGZxp4L7YnTfWlF9y3CzeJAjMNWpuv0DBF46u+HLRI3M19tH6RXaDl/rFsDyZcN48eA4SGj1+o1EBWpOimx2lqwb/K/KUSgXVqVNeeCkY7ULr/vNCvLUXeuNOhqJLh0yM1HJDkBqLmfgVGMauwplx/SY7uki/JHyc6he273cogSd8eChd1SEJ82PnCz8gMv8AdSJ5QfObgSrvwNxDra4dCB40hcy7p2BBkiojNiHx5DvY4HLwwIg+gIkcx2Msdx+jtDjudeKf9G/J0C+QyWj5k1QWHViVkzU5LgAcKAMNiXQR7w/msWRI0XVGHLdo4nraKmK/AgRSXLWsfVauDOnJabe4EaH6jeHcWEBvhx7r2XAgaXKeuZASzdnUvGO6J4SNk2sAbzrpnMNpM9/rxgY4nnlb/RrQon+RZ0cx/Eoy4NvYngva134n5enkIHRsS671lUYPXkTlSo0aulLi/0u5IO2ZY68Ov2hnsNop6Sbr6UxoVkVXrLhikae6wumnXlL6kzvjBqRQqLjJlpdnkIJGAIEWUtKGxc2AkjxpslU4nLhUWpzfXn/eQEzIZGwpe5+pI1igva3K6fxz0FVuVv26rSwGVpUY1mm5mG/qht/dejcFMb0CTDZQ58+CwO4mUC8+XdXeUl9aW7VNpzR0X1JkFXp7IFi8yqztPSvNZsIEP7uRS7YX1z4t9f9nbFY8+KzdG+O5dgrI9AUVGR6fABwN9LeZLpOh5utjz1wxsz7HoFTsy62YK6t6hLaOKykqzng2P/NpBk8F6CBkahYDu047yo1zGDTnV78QRbXOPGYNLlWPBXmsUcPoQwza56keFFwYAi9CH+L7kZsAAvV0Dvec1Qrk2Xz0AqPISTjPR8/LbeU834aBoPbt25/JKypB1jkSwuNpe91Ti2uI1v/FfzOBsnWrw/Ck5hipPlWDomwGu+2KT2Vigkeo3r6XUnh5EAzfF9ot0HG/LCRJNfOfOcRPIey3MrQgVHKupNLUiYAAK/cfqg08lZ9Fau24EX8jmNAQzO9aAsVBoW+v91HugN5Ju0oAkHNjEnT7Ix49sb6j5oAvAe2gBgaVNQg9yQc5/RWQkO6qd/tPGExtz2Yceo5OLHWveo27UNmwxSIUbA8Uw/4woQery3vV66tNPoVqqASq7hQW8hZmKXHHsQEokSRrHnN7mdIq4kBXrqmrPZDNF3QChNsXdekVCWaugUpVpC4ChQodb+DgOhEkqsSr3xIg+yL0cYm9BhmOENzCtLNeGkGKI946i86CQPAgcVRYRSuTMDF/ui4bOSUrFx8iN9Jv8NXcemoZ/BKtHHUwDGXjsfgyGQlk5nAcmTe0snkZTSmbv5cQQs9pOPytbnCzV1nGFn0G80nCFtveQlQzC2HfYEfKizyzBf2kZcOPss622TITZymROBTCpjQeLeqkITAHJPJIInu8Nor1IeX/hTmO/dD7/ajixfsq0yM4wtc/YXsdXTX6IGoiAjddd2RBejLYxTRK3Uezh4uoVljcFELqvgOr/XLhuBbWx2WXLGDk/hZTG+kpQui6jKs/OQRlSCMy1QhPR94zCS2RV/d2uGixoXHZA6AFgkRoblPHdJu/mJU14gY2O71mnsljlXlLyudmkxp2XTUk6Wu0c1aqIil7ooravhi8vAh5zcQAAE/v+rtQvlE4/Dl7qDcosRSPJAmyxnVgy04eVsH7n/+M43bVBtp0IYYGo7yZe/fLME9mA/mUREYaMpaWecCWFxtK6UF10+ZSNsErzbMonmqSvpLGNBRLw3bGCSEMmL6ROdY5pnwX34L1Sttj7wvY5oOqLUDZVS3xTNCkRt2U0cmIxXety17RIVjpshUYAle9RFQnIyL/S1f10qqcCvEmjcEkjPZphA4DNdkcPjMPH4zYTqJlSvCTXIdTWAm3qqOA+MorR6ER4GT/woWm71gP+a1y7Fys04g+RF+EbQhAJQKPkzVrTjB/Pw68c4RNw/k1ntvIfZXfg3PySQ3JXoyOfKFIBHNPtXbe0mj+byTs5fQCr2HYM54HXbyMvdAPc9v8nQwfC9MGsuVZCCj6UovsZGew4dfTN8gPULGzqN1/h+GpK9mab4OiLFUbAdg06idKljneiBuuX2VLrh2G6GQ1adCeiNLgT7nu8UOPuKaDfxYnu2aUmzpQoDJmriv78EEweiXXV685j+hhsvmj//tbfDOHDAnXtwvW03vyvxzmFk4/sHCeseHxHmtWXlLRcFm9rXOaoCx2W1o2rqz7AEKIWKXksLjB4zhGLMQ7ps6nV8e7RH6iGdbH7blegAAA6IOVmvOI0Nr/BgpWjb3CZ1UncIEb1puqwPlcdJU9r0c04meGitNcLBqIWOwrbjXDruflyyTCiVGSFtVXvSEP22wAiH1ldC+t1Ks6wMqNQPDYYhwdI5TqCKKHOEvx+UiI8aJfG8TekZdDtLu+rtOg08amdx4gB9JkYXDjGdFqlIzbuP4RhAMKWO4ePxlf9RXgDe0RVA1QJEOz3xvg8FWLsrkLlXvbjk503M7383V/vtz3KEyNjdibrfzqJnO9//u/A8F3vN3O78PHct4lbGcyOgcPiJUnNoSAAWfAKbFdXGR3HB5ZJgU0RyBXVrFvaUlxwgxpmeyEPd2gAGuH/RdM20PkFTXwlqsLrbBcI5Vvvkd2up7P/AdYJv6r8UZlh5bNJMA4TLJ7pHXv9qKwqG6dVMDXPasS5foqNj0L5C+WurRfOMvnubvg5IiaaPDzBAMKdtSQARVutQwl/yO0FkFqO1y9N9ANhawU5mAG2sXo9Q9zHeZSIGD7RKkDtLnLjvNowrsLJKQb+6bAhu4DJMvetrLQnLetLsCJ6kI+YbqZ6DCt8v83J9E7wdrtp/9j3fH6Wt9nyVIwCwE+bUxQSsbBVVvf+SUvnANzTe6GJdsZ4cKqVgko/xzhaAWlzVQVc/e4k6d0J+QCFvwdjtFyVNV0uGYrP3a++9hlSyZz3A4zN/rRzLG3Qia+WnGP4N1zcLM8yUyuzUR52zqUw4DMB3RyuX3w3+btU6W/WO+a2Kb0XpnjL8Y+qVR2ObQ1r1jTtzm9mI5V5tUqXsS3KzX+P2AA+j104raPlVG0i0o8VekamBkRyFeRY10b7bENd3LT16134eRiNPVrn6RVodLivCj7Aes/J5s2kT34WH82kzbHuuRbQobQbSYo6eon00h25GJrNB6PwepE8qvl/9/EscM2AyoFMxvm+0MJHR9pibKCcSSVHIZ29WPhFUuWOmMKTZZhHRAejM0K+otRZkRz5MyLIR2sYM4gzSnmg3nTe9J+sZ98OWEwQ5OKLNAwQCAiHs6m5tBagSS3sgpctY+1FIzW7rkjtHV8ACsP6I/Q/97lIW5xgyLe1frjQahCFJJcH+FY1ZH4rjuJRmiK1SX0dqXRL6Quax6JmVMcDEGmFeBhFcTciqF3b70kMAK0aM1XNt8CWy7vOW5HVvuwsNxjMCZiE5sxnuFdd8FV/GZAw6iCEz+fbrh/wdMcIOBNdYBil/jJ8k/eY/zzar6gkcc41v69ymH3qcI7KLT1l0W7SfjabRqkMMlbmFyt/+PMljefSIaomAhkcY9WAsZ3LlWoqAsWNv3gHShaWJ2MR6I4CxJI3VrKGhNM/xYOTdylcB5ZfwOfRHC3t5+4UJUpV8bzOyGLoOVHkzXXCxLI8IZ7/aknw/B4UcEoBr1KwF0HuBXJEKzDdHyLqw2GLT9urXs/vXnS6QbpzgePayN4Q6D4Xf8IRjQLJsrVLRsnxPgyEKIphZOnkU92xXUXUOKkzY0NsMySH7mUskVrAZI8SUlNGq8XoBRegn17KbRuzfxgkTYI2g1PIR2XEFXEtZhpBa1s4NHjnBMi40fyEvVzSh61yQKGjN9UkatrpbMXiFk+w4zq39rOn+qv8vex+SDDjIaAiVRnllJrWdyYVryDT6o9kGbhbcTVQSjg8Y+7LYXySSiK7b9JIbwc79RCWypZZNPWnqZR3WWouvv8ttFgXJEvYo6fxSvOg/OR1WfuttFXDdmH9+NuJ9ptepYAUFLjNUgv8T7qrBH/DvEd5OcGhY/ymaOcJjOsmUtczYCnPlf4pnV8c6SalXfeMx+nNa96xvpUa3gX9N5y8CzAmVLuHjN0SZ95hWSxClOOZ/gKguLloCgoFROpp9LXiMHlw6gwX07Of65WNl0JTdC9iMLmIJWv75ziDdhXQTSWuxX8TV8UfC6xYs0MeFiN+T2NmVxiLT0TXHYf2RlyHceDFF6Pf22eddhKCs04ndz/Oz+h5gezf2JAAL3975C7m3IIaJdHvcUeGf9ICmnkCGCr97wV8VX4qVzW4FMJFz0ffHTjsoRitfkW97K3m230r3WhI+et22BcpKOOWu/eJfe+cBa8cx1JuhCvCoI9Bw0gQUhLiVwVB8rDevCWt8DLd8uHsVX7mD8ARW40UCiMnLK/fSiDV5OMMnDJgABNqD/UX6u0sOkYDc9eFgAAAAAAAAAAAAAADcYQAAAAAAAAAA="></div></div></div></section><section class="p-section" id="programs"><div class="p-wrap"><h2>Explore all 20 courses</h2><p class="p-sub">Search by technology or career goal. Every course links to its existing page.</p><label for="p-search"><strong>Search by course or skill</strong></label><br><input class="p-search" type="search" id="p-search" placeholder="Search by course or skill"><div class="p-filter"><button type="button" data-p-filter="all" aria-pressed="true">All courses</button><button type="button" data-p-filter="data" aria-pressed="false">Data &amp; AI</button><button type="button" data-p-filter="marketing" aria-pressed="false">Marketing</button><button type="button" data-p-filter="cloud" aria-pressed="false">Cloud &amp; IT</button><button type="button" data-p-filter="design" aria-pressed="false">Design &amp; Marketing</button><button type="button" data-p-filter="dev" aria-pressed="false">Development</button><button type="button" data-p-filter="career" aria-pressed="false">Career skills</button></div><p id="p-count" aria-live="polite"></p><div class="p-grid"><article class="p-card" data-p-search data-cat="data"><div class="p-card-icon" aria-hidden="true">▥</div><h3>Data Analytics</h3><p>Master the tools to turn raw data into business insights.</p><div class="p-tools">Excel · SQL · Power BI · Python</div><div class="p-actions"><a class="p-btn primary" href="https://aflinstitute.in/data-analytics-course-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="https://aflinstitute.in/data-analytics-syllabus.html">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="data"><div class="p-card-icon" aria-hidden="true">⌘</div><h3>AI &amp; Machine Learning</h3><p>Build intelligent solutions and explore generative AI.</p><div class="p-tools">Python · ML · GenAI</div><div class="p-actions"><a class="p-btn primary" href="https://aflinstitute.in/ai-ml-course-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="https://aflinstitute.in/ai-ml-syllabus.html">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="data"><div class="p-card-icon" aria-hidden="true">↗</div><h3>Data Science</h3><p>Learn predictive modelling and advanced data visualization.</p><div class="p-tools">Python · Statistics · ML</div><div class="p-actions"><a class="p-btn primary" href="https://aflinstitute.in/data-science-course-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="https://aflinstitute.in/data-science-syllabus.html">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="marketing"><div class="p-card-icon" aria-hidden="true">▥</div><h3>Digital Marketing</h3><p>Create campaigns and measure their impact.</p><div class="p-tools">SEO · Google Ads · Meta Ads</div><div class="p-actions"><a class="p-btn primary" href="https://aflinstitute.in/digital-marketing-course-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="https://aflinstitute.in/digital-marketing-syllabus.html">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="cloud"><div class="p-card-icon" aria-hidden="true">⌘</div><h3>AWS Cloud</h3><p>Explore cloud infrastructure and modern AWS services.</p><div class="p-tools">EC2 · S3 · IAM · VPC</div><div class="p-actions"><a class="p-btn primary" href="https://aflinstitute.in/aws-cloud-course-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="https://aflinstitute.in/aws-cloud-syllabus.html">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="cloud"><div class="p-card-icon" aria-hidden="true">↗</div><h3>Cyber Security</h3><p>Develop security skills with hands-on labs.</p><div class="p-tools">Linux · SOC · SIEM</div><div class="p-actions"><a class="p-btn primary" href="https://aflinstitute.in/cyber-security-course-vadodara/">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="https://aflinstitute.in/cyber-security-syllabus.html">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="design"><div class="p-card-icon" aria-hidden="true">▥</div><h3>Graphic Design</h3><p>Build a creative portfolio and visual communication skills.</p><div class="p-tools">Photoshop · Illustrator · Canva</div><div class="p-actions"><a class="p-btn primary" href="https://aflinstitute.in/graphic-design-course-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="https://aflinstitute.in/graphic-design-syllabus.html">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="cloud"><div class="p-card-icon" aria-hidden="true">⌘</div><h3>DevOps</h3><p>Explore automated software delivery and infrastructure workflows.</p><div class="p-tools">Git · Docker · CI/CD</div><div class="p-actions"><a class="p-btn primary" href="/devops-course-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="/devops-course-vadodara.html#curriculum">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="dev"><div class="p-card-icon" aria-hidden="true">↗</div><h3>Full-Stack Development</h3><p>Build web applications from interfaces to databases and APIs.</p><div class="p-tools">HTML · JavaScript · APIs</div><div class="p-actions"><a class="p-btn primary" href="/full-stack-development-course-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="/full-stack-development-course-vadodara.html#curriculum">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="design"><div class="p-card-icon" aria-hidden="true">▥</div><h3>UI/UX Design</h3><p>Explore user research, interface design and interactive prototypes.</p><div class="p-tools">Figma · Wireframes · Usability</div><div class="p-actions"><a class="p-btn primary" href="/ui-ux-design-course-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="/ui-ux-design-course-vadodara.html#curriculum">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="cloud"><div class="p-card-icon" aria-hidden="true">⌘</div><h3>Azure</h3><p>Explore Microsoft cloud services and infrastructure fundamentals.</p><div class="p-tools">Azure · Cloud · Networking</div><div class="p-actions"><a class="p-btn primary" href="/azure-course-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="/azure-course-vadodara.html#curriculum">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="data"><div class="p-card-icon" aria-hidden="true">↗</div><h3>Machine Learning</h3><p>Learn how predictive models are built, evaluated and improved.</p><div class="p-tools">Python · Models · Evaluation</div><div class="p-actions"><a class="p-btn primary" href="/machine-learning-course-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="/machine-learning-course-vadodara.html#curriculum">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="design"><div class="p-card-icon" aria-hidden="true">▥</div><h3>Video Editing</h3><p>Explore visual storytelling, editing workflows and post-production.</p><div class="p-tools">Editing · Audio · Colour</div><div class="p-actions"><a class="p-btn primary" href="/video-editing-course-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="/video-editing-course-vadodara.html#curriculum">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="dev"><div class="p-card-icon" aria-hidden="true">⌘</div><h3>Coding</h3><p>Build programming logic and practical problem-solving skills.</p><div class="p-tools">Programming · Logic · Projects</div><div class="p-actions"><a class="p-btn primary" href="/coding-course-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="/coding-course-vadodara.html#curriculum">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="career"><div class="p-card-icon" aria-hidden="true">↗</div><h3>IT Internship</h3><p>Explore guided projects and practical technology experience.</p><div class="p-tools">Projects · Mentoring · Practice</div><div class="p-actions"><a class="p-btn primary" href="/it-internship-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="/it-internship-vadodara.html#curriculum">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="dev"><div class="p-card-icon" aria-hidden="true">▥</div><h3>Python</h3><p>Learn Python fundamentals and practical programming workflows.</p><div class="p-tools">Python · Automation · Data</div><div class="p-actions"><a class="p-btn primary" href="/python-course-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="/python-course-vadodara.html#curriculum">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="marketing"><div class="p-card-icon" aria-hidden="true">⌘</div><h3>SEO</h3><p>Explore search visibility, keyword research and website optimization.</p><div class="p-tools">Keywords · On-page · Technical SEO</div><div class="p-actions"><a class="p-btn primary" href="/seo-course-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="/seo-course-vadodara.html#curriculum">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="data"><div class="p-card-icon" aria-hidden="true">↗</div><h3>Advanced Excel</h3><p>Build spreadsheet skills for analysis, reporting and dashboards.</p><div class="p-tools">Formulas · PivotTables · Power Query</div><div class="p-actions"><a class="p-btn primary" href="/advanced-excel-course-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="/advanced-excel-course-vadodara.html#curriculum">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="dev"><div class="p-card-icon" aria-hidden="true">▥</div><h3>Automation Testing</h3><p>Explore software quality, test automation and validation workflows.</p><div class="p-tools">Testing · Automation · QA</div><div class="p-actions"><a class="p-btn primary" href="/automation-testing-course-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="/automation-testing-course-vadodara.html#curriculum">Syllabus <span aria-hidden="true">›</span></a></div></article><article class="p-card" data-p-search data-cat="data"><div class="p-card-icon" aria-hidden="true">⌘</div><h3>DBA &amp; SQL</h3><p>Build database querying and management fundamentals.</p><div class="p-tools">SQL · Joins · Databases</div><div class="p-actions"><a class="p-btn primary" href="/dba-sql-course-vadodara.html">Course details <span aria-hidden="true">›</span></a><a class="p-btn secondary" href="/dba-sql-course-vadodara.html#curriculum">Syllabus <span aria-hidden="true">›</span></a></div></article></div></div></section><section class="p-section tint"><div class="p-wrap"><h2>Not sure which course to choose?</h2><p class="p-sub">Start with the outcome you want, then explore relevant learning options.</p><div class="p-grid "><article class="p-card"><div class="p-card-icon" aria-hidden="true">▥</div><h3>Data &amp; business insights</h3><p>Start with Excel, Data Analytics, Power BI or SQL; explore Data Science and AI next.</p></article><article class="p-card"><div class="p-card-icon" aria-hidden="true">⌘</div><h3>Technology &amp; infrastructure</h3><p>Explore Python, development, testing, AWS, Azure, DevOps or Cyber Security.</p></article><article class="p-card"><div class="p-card-icon" aria-hidden="true">✦</div><h3>Design &amp; growth</h3><p>Explore Graphic Design, UI/UX, Video Editing, SEO and Digital Marketing.</p></article></div></div></section><section class="p-section"><div class="p-wrap"><div class="p-cta"><div><h2>Let us help you compare programs</h2><p>Ask about prerequisites, fees, duration and learning mode before enrolling.</p></div><div class="p-actions"><button class="p-btn primary" data-enquire type="button">Free Career Counselling</button></div></div></div></section></main><footer class="afl-footer" id="contact-footer">
+ <div class="wrap footer-brochure">
+  <div class="footer-brochure-title"><h2>Get Brochure</h2><p>Explore course details and fee information.</p></div>
+  <form id="footer-brochure-form">
+   <div><label for="footer-name">Name</label><input id="footer-name" required autocomplete="name" placeholder="Full name" maxlength="100"></div>
+   <div><label for="footer-mobile">Mobile no.</label><input id="footer-mobile" type="tel" inputmode="numeric" autocomplete="tel-national" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit number"></div>
+   <div><label for="footer-course">Course</label><select id="footer-course" required><option value="" disabled selected>Select course</option><option>Data Analytics</option><option>Data Science</option><option>AI &amp; Machine Learning</option><option>AWS Cloud</option><option>Cyber Security</option><option>Digital Marketing</option><option>Graphic Design</option><option>DevOps</option><option>Full-Stack Development</option><option>UI/UX Design</option><option>Azure</option><option>Machine Learning</option><option>Video Editing</option><option>Coding</option><option>IT Internship</option><option>Python</option><option>SEO</option><option>Advanced Excel</option><option>Automation Testing</option><option>DBA &amp; SQL</option></select></div>
+   <div><label for="footer-city">City</label><input id="footer-city" required autocomplete="address-level2" placeholder="Your city" maxlength="80"></div>
+   <button type="submit">Get on WhatsApp</button>
+  </form>
+  <small>Review and send your enquiry in WhatsApp.</small>
+ </div>
+ <div class="wrap footer-brand-row"><a class="brand" href="/"><img src="/afl-homepage/assets/logo.webp" alt="" width="55" height="55"><span><b>AFL Institute</b><small>Analytics Fusion Lab</small></span></a><a class="footer-youtube" href="https://www.youtube.com/@AnalyticsFusionLab" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> AFL on YouTube</a><div class="production-social"><a href="https://www.facebook.com/share/1DAAJi81hw/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/analytics_fusion.lab" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/analytics-fusion-lab-4167803a5" target="_blank" rel="noopener">LinkedIn</a></div></div>
+ <div class="wrap footer-info-grid">
+  <section class="footer-contact"><h3>Vadodara Head Office</h3><p>407, Helix Complex, Opposite Hotel Surya,<br>Sayajigunj, Vadodara, Gujarat 390007</p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=AFL+Institute+407+Helix+Complex+Opposite+Hotel+Surya+Sayajigunj+Vadodara+Gujarat+390007" target="_blank" rel="noopener" class="footer-direction">Get Directions on Google Maps</a><h3 class="footer-contact-heading">Contact Info</h3><a href="tel:+919054616214">+91 90546 16214</a><a href="https://wa.me/919054616214" target="_blank" rel="noopener">WhatsApp Enquiry</a><a href="mailto:Analytics.fusion.lab@gmail.com">Analytics.fusion.lab@gmail.com</a></section>
+  <section class="footer-courses"><h3>Explore Our Top Courses</h3><div class="footer-course-links"><a href="/data-analytics-course-vadodara.html">Data Analytics</a><a href="/data-science-course-vadodara.html">Data Science</a><a href="/ai-ml-course-vadodara.html">AI &amp; Machine Learning</a><a href="/aws-cloud-course-vadodara.html">AWS Cloud</a><a href="https://aflinstitute.in/cyber-security-course-vadodara/">Cyber Security</a><a href="/digital-marketing-course-vadodara.html">Digital Marketing</a><a href="/graphic-design-course-vadodara.html">Graphic Design</a><a href="/#courses">View All 20 Courses</a></div></section>
+  <section class="footer-map"><h3>Find Us on Google Maps</h3><iframe title="Google Maps location of AFL Institute, Sayajigunj, Vadodara" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3691.1738046130413!2d73.18009387569491!3d22.30926564256962!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395fcf10fb8a7c6b%3A0xe84ae86ae1f1c9f8!2sAFL+INSTITUTE!5e0!3m2!1sen!2sin!4v1788962179599!5m2!1sen!2sin" width="420" height="260" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><a href="https://www.google.com/maps/dir/?api=1&amp;destination=AFL+Institute+407+Helix+Complex+Opposite+Hotel+Surya+Sayajigunj+Vadodara+Gujarat+390007" target="_blank" rel="noopener" class="footer-map-link">Open Google Maps</a></section>
+ </div>
+ <nav class="wrap footer-nav" aria-label="Footer navigation"><a href="https://aflinstitute.in/about.html">About Us</a><a href="/#courses">Courses</a><a href="https://aflinstitute.in/syllabus.html">Syllabus</a><a href="https://aflinstitute.in/join-afl-team.html">Work With Us</a><a href="https://aflinstitute.in/hire-afl-talent.html">Hire AFL Talent</a><a href="https://aflinstitute.in/blog.html">Blog</a><a href="https://aflinstitute.in/contact.html">Contact Us</a></nav>
+ <div class="wrap footer-end">© 2026 Analytics Fusion Lab Institute. All Rights Reserved.</div>
+<div class="wrap footer-tribute"><strong lang="hi">स्वामी अड़गड़ानंद जी महाराज</strong></div>
 </footer>
+<a class="floating-google-rating" href="https://www.google.com/maps/search/?api=1&amp;query=AFL+Institute+Helix+Complex+407+Opposite+Hotel+Surya+Sayajigunj+Vadodara+Gujarat+390007" target="_blank" rel="noopener" aria-label="AFL Institute Google rating 4.9 out of 5, checked 27 December 2026. View Google reviews" title="Google rating checked 27 Dec 2026">
+  <span class="rating-inner"><span class="rating-label">Google rating</span><strong>4.9</strong><span class="rating-stars" aria-hidden="true">★★★★★</span><span class="rating-google" aria-hidden="true"><i>G</i><i>o</i><i>o</i><i>g</i><i>l</i><i>e</i></span></span>
+</a>
+<a class="floating-whatsapp" href="https://wa.me/919054616214" target="_blank" rel="noopener" aria-label="Chat with AFL Institute on WhatsApp" title="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true" fill="none"><path d="M16 3.5a12.5 12.5 0 0 0-10.9 18.6L3.5 28.5l6.5-1.6A12.5 12.5 0 1 0 16 3.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11 9.7c.5-.7 1.4-.8 1.8-.1l1.7 3.3c.2.5 0 .9-.5 1.4l-.9.9c1 2.2 2.6 3.8 4.9 4.7l1-1.3c.3-.4.7-.5 1.2-.3l3 1.5c.6.3.6.8.4 1.3-.6 1.6-2.3 2.4-4 2.1-5.4-.9-10.1-5.6-10.1-10.5 0-1.2.5-2.2 1.5-3Z" fill="currentColor"/></svg>
+</a>
+<dialog id="enquiry"><form method="dialog" class="dialog-close"><button aria-label="Close enquiry">×</button></form><h2>Let's plan your next step</h2><p>Choose your course and prepare a WhatsApp enquiry. Nothing is sent until you confirm in WhatsApp.</p><form id="enquiry-form"><label for="name">Your name</label><input id="name" required autocomplete="name" placeholder="Full name"><label for="program">Interested in</label><select id="program"><option>Data Analytics</option><option>Data Science</option><option>AI &amp; Machine Learning</option><option>AWS Cloud</option><option>Cyber Security</option><option>Digital Marketing</option><option>Graphic Design</option><option>DevOps</option><option>Full-Stack Development</option><option>UI/UX Design</option><option>Azure</option><option>Machine Learning</option><option>Video Editing</option><option>Coding</option><option>IT Internship</option><option>Python</option><option>SEO</option><option>Advanced Excel</option><option>Automation Testing</option><option>DBA &amp; SQL</option><option>Not sure yet</option></select><label for="purpose">Enquiry</label><select id="purpose"><option>Book a free demo</option><option>Request a course brochure</option><option>Career counselling</option><option>Ask about course availability</option></select><button class="btn primary" type="submit">Continue to WhatsApp</button><small>Review your message before sending in WhatsApp.</small></form></dialog>
+<script>const filters=[...document.querySelectorAll('.filter')], courses=[...document.querySelectorAll('.course')];
+filters.forEach(b=>b.addEventListener('click',()=>{filters.forEach(f=>{f.classList.toggle('selected',f===b);f.setAttribute('aria-pressed',String(f===b))});courses.forEach(c=>c.hidden=b.dataset.filter!=='all'&&c.dataset.category!==b.dataset.filter)}));
+const menu=document.querySelector('.mobile-toggle'),nav=document.querySelector('#navlinks');menu.addEventListener('click',()=>{const state=menu.getAttribute('aria-expanded')==='true';menu.setAttribute('aria-expanded',String(!state));nav.classList.toggle('open',!state)});nav.querySelectorAll('a,button').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
+const dialog=document.querySelector('#enquiry');document.querySelectorAll('[data-enquire]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.program){document.querySelector('#program').value=b.dataset.program;document.querySelector('#purpose').value=b.textContent.includes('Demo')?'Book a free demo':'Ask about course availability'}else if(b.textContent.includes('Brochure'))document.querySelector('#purpose').value='Request a course brochure';else if(/counsell(?:or|ing)|guidance/i.test(b.textContent))document.querySelector('#purpose').value='Career counselling';else document.querySelector('#purpose').value='Book a free demo';dialog.showModal()}));
+document.querySelector('#enquiry-form').addEventListener('submit',e=>{e.preventDefault();const name=document.querySelector('#name').value.trim(),program=document.querySelector('#program').value,purpose=document.querySelector('#purpose').value;if(!name)return;window.open('https://wa.me/919054616214?text='+encodeURIComponent('Hello AFL Institute, my name is '+name+'. I am interested in '+program+'. I would like to '+purpose.toLowerCase()+'.'),'_blank','noopener,noreferrer');dialog.close()});
 
-<!-- 10s WhatsApp Pop-up Modal -->
-<div id="waPopupOverlay" class="wa-popup-overlay">
-    <div class="wa-popup-box">
-        <button class="wa-popup-close" onclick="closeWaPopup()"><i class="fa-solid fa-xmark"></i></button>
-        <div class="wa-popup-header">
-            <i class="fa-brands fa-whatsapp"></i>
-            <h3>Talk to a <span>Counselor</span></h3>
-        </div>
-        <div class="wa-popup-body">
-            <p>Get the course brochure, placement details, and expert guidance directly on WhatsApp!</p>
-            <a href="https://wa.me/919054616214" target="_blank" class="btn btn-primary" style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px; background-color: #25d366; border-color: #25d366; color: white;">
-                <i class="fa-brands fa-whatsapp" style="font-size: 1.2rem;"></i> Message Us Now
-            </a>
-        </div>
-    </div>
-</div>
-
-
-<!-- Custom JS -->
-<script src="assets/js/main.js"></script>
-
-<!-- WhatsApp Popup Script -->
-<script>
-    // Trigger popup after 10 seconds of page load
-    setTimeout(function() {
-        // If they are already on the contact page or clicked close, maybe don't bother?
-        // The user asked "pop up evertime", so we just show it.
-        const waOverlay = document.getElementById('waPopupOverlay');
-        if(waOverlay) {
-            waOverlay.classList.add('active');
-        }
-    }, 10000);
-
-    function closeWaPopup() {
-        document.getElementById('waPopupOverlay').classList.remove('active');
+// Smooth endlessly moving carousel; one accessible copy of each profile.
+function initLoopSlider(viewport, toggle) {
+  const track = viewport?.querySelector('.success-grid');
+  if (!track || !toggle || track.children.length < 2) return;
+  const cards = Array.from(track.children);
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  let playing = !reduceMotion.matches, hovering = false, focused = false, visible = false, touchUntil = 0;
+  let duplicate;
+  for (const card of cards) {
+    const clone = card.cloneNode(true);
+    clone.setAttribute('aria-hidden', 'true');
+    track.append(clone);
+    if (!duplicate) duplicate = clone;
+  }
+  const updateButton = () => { toggle.textContent = playing ? 'Pause slider' : 'Play slider'; };
+  toggle.hidden = false;
+  updateButton();
+  toggle.addEventListener('click', () => { playing = !playing; updateButton(); });
+  reduceMotion.addEventListener('change', e => { if (e.matches) { playing = false; updateButton(); } });
+  viewport.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') hovering = true; });
+  viewport.addEventListener('pointerleave', () => { hovering = false; });
+  viewport.addEventListener('focusin', () => { focused = true; });
+  viewport.addEventListener('focusout', () => { focused = false; });
+  viewport.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') touchUntil = performance.now() + 3000; });
+  viewport.addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') touchUntil = performance.now() + 3000; });
+  viewport.addEventListener('wheel', () => { touchUntil = performance.now() + 1200; }, {passive:true});
+  new IntersectionObserver(entries => { visible = entries.some(e => e.isIntersecting); }, {threshold:0.05}).observe(viewport);
+  let position = 0, last = performance.now();
+  function frame(now) {
+    const dt = Math.min((now - last) / 1000, 0.05);
+    last = now;
+    const cycle = duplicate.offsetLeft - cards[0].offsetLeft;
+    if (playing && visible && !hovering && !focused && now > touchUntil && cycle > 0 && !document.hidden) {
+      position = (position + dt * 36) % cycle;
+      viewport.scrollLeft = position;
+    } else {
+      position = viewport.scrollLeft;
     }
-</script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}
+initLoopSlider(document.querySelector('#success-slider'), document.querySelector('.success-toggle'));
+initLoopSlider(document.querySelector('#review-slider'), document.querySelector('#review-toggle'));
 
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-    const menuBtn = document.getElementById("mobileMenuBtn");
-    const navMenu = document.getElementById("navMenu");
-
-    if (menuBtn && navMenu) {
-        menuBtn.addEventListener("click", function () {
-            navMenu.classList.toggle("active");
-        });
-    }
+const careerForm=document.querySelector('#career-kit-form');
+careerForm?.addEventListener('submit', e=>{
+ e.preventDefault();
+ if(!careerForm.reportValidity()) return;
+ const name=document.querySelector('#kit-name').value.trim();
+ const phone=document.querySelector('#kit-phone').value.trim();
+ const course=document.querySelector('#kit-course').value;
+ if(!name){document.querySelector('#kit-name').focus();return;}
+ const message='Hello AFL Institute, my name is '+name+'. I am interested in '+course+'. Please share the course brochure, learning roadmap, fee details and career guidance. My WhatsApp number is +91 '+phone+'.';
+ window.open('https://wa.me/919054616214?text='+encodeURIComponent(message),'_blank','noopener,noreferrer');
 });
-</script>
 
-</body>
-
-</html>
-
-
-
-
-
-
-
-
-
-
-
+const footerBrochure=document.querySelector('#footer-brochure-form');
+footerBrochure?.addEventListener('submit',e=>{
+ e.preventDefault();
+ if(!footerBrochure.reportValidity()) return;
+ const name=document.querySelector('#footer-name').value.trim(), mobile=document.querySelector('#footer-mobile').value.trim(), course=document.querySelector('#footer-course').value, city=document.querySelector('#footer-city').value.trim();
+ if(!name||!city) return;
+ const message='Hello AFL Institute, I am '+name+' from '+city+'. I am interested in '+course+'. Please share the course brochure and fee details. My WhatsApp number is +91 '+mobile+'.';
+ window.open('https://wa.me/919054616214?text='+encodeURIComponent(message),'_blank','noopener,noreferrer');
+});
+</script><script>
+document.querySelectorAll('.p-form').forEach(form=>form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const lines=[form.dataset.message];new FormData(form).forEach((v,k)=>{if(String(v).trim())lines.push(k+': '+String(v).trim())});window.open('https://wa.me/919054616214?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener,noreferrer')}));
+const pSearch=document.querySelector('#p-search');if(pSearch){let active='all';const targets=[...document.querySelectorAll('[data-p-search]')], counter=document.querySelector('#p-count');function apply(){const q=pSearch.value.toLowerCase().trim();let n=0;targets.forEach(c=>{const show=(active==='all'||c.dataset.cat===active)&&c.textContent.toLowerCase().includes(q);c.hidden=!show;if(show)n++});counter.textContent=n+' of '+targets.length+' shown'+(n?'':' — try another search.')}pSearch.addEventListener('input',apply);document.querySelectorAll('[data-p-filter]').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.pFilter;document.querySelectorAll('[data-p-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));apply();}
+</script></body></html>
